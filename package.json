@@ -8,6 +8,9 @@
     "dev:server": "node --no-warnings --import tsx --watch server/index.ts",
     "dev:web": "vite",
     "build": "vite build",
+    "export:snapshot": "node --no-warnings --import tsx scripts/export-snapshot.ts",
+    "build:pages": "node --no-warnings --import tsx scripts/export-snapshot.ts --if-missing && VITE_STATIC_MODE=true VITE_BASE_PATH=/fridgenook/ vite build",
+    "publish:pages": "npm run export:snapshot && git add public/snapshot.json && git commit -m \"Update FridgeNook snapshot\" && git push",
     "start": "NODE_ENV=production node --no-warnings --import tsx server/index.ts",
     "typecheck": "tsc --noEmit"
   },

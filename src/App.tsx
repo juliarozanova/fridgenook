@@ -24,7 +24,7 @@ import type {
   UpdateStockInput,
   WeekPlanResponse,
 } from '../shared/types';
-import { api } from './api';
+import { api, IS_STATIC_MODE } from './api';
 import { GroceryList } from './components/GroceryList';
 import { IllustratedFridge } from './components/IllustratedFridge';
 import { MealPlanner } from './components/MealPlanner';
@@ -180,53 +180,74 @@ export const App: React.FC = () => {
     );
   };
 
-  const handleAdjustQuantity = async (item: StockItem, delta: number) => {
-    const nextQty = Math.max(0, Number((item.quantity + delta).toFixed(2)));
-    await api.updateStock(item.id, { quantity: nextQty });
-    await loadAll();
-  };
+  const runMutation = useCallback(
+    async (fn: () => Promise<void>) => {
+      try {
+        await fn();
+      } catch (err) {
+        showToast(err instanceof Error ? err.message : 'Action failed');
+      }
+    },
+    [showToast],
+  );
 
-  const handleToggleDefrost = async (item: StockItem, delta: number) => {
-    const nextDefrost = Math.max(
-      0,
-      Math.min(item.quantity, Number((item.defrostingQty + delta).toFixed(2))),
-    );
-    await api.updateStock(item.id, { defrostingQty: nextDefrost });
-    await loadAll();
-    if (delta > 0) {
-      showToast(`Moved 1× ${item.name} to the Fridge Defrosting Shelf!`);
-    } else {
-      showToast(`Returned 1× ${item.name} back to the Freezer.`);
-    }
-  };
+  const handleAdjustQuantity = async (item: StockItem, delta: number) =>
+    runMutation(async () => {
+      const nextQty = Math.max(0, Number((item.quantity + delta).toFixed(2)));
+      await api.updateStock(item.id, { quantity: nextQty });
+      await loadAll();
+    });
 
-  const handleCreateStock = async (input: CreateStockInput) => {
-    const created = await api.createStock(input);
-    await loadAll();
-    showToast(`Added ${created.name} to your ${created.location}!`);
-  };
+  const handleToggleDefrost = async (item: StockItem, delta: number) =>
+    runMutation(async () => {
+      const nextDefrost = Math.max(
+        0,
+        Math.min(item.quantity, Number((item.defrostingQty + delta).toFixed(2))),
+      );
+      await api.updateStock(item.id, { defrostingQty: nextDefrost });
+      await loadAll();
+      if (delta > 0) {
+        showToast(`Moved 1× ${item.name} to the Fridge Defrosting Shelf!`);
+      } else {
+        showToast(`Returned 1× ${item.name} back to the Freezer.`);
+      }
+    });
 
-  const handleUpdateStock = async (id: number, input: UpdateStockInput) => {
-    const updated = await api.updateStock(id, input);
-    await loadAll();
-    showToast(`Updated ${updated.name}.`);
-  };
+  const handleCreateStock = async (input: CreateStockInput) =>
+    runMutation(async () => {
+      const created = await api.createStock(input);
+      await loadAll();
+      showToast(`Added ${created.name} to your ${created.location}!`);
+    });
 
-  const handleDeleteStock = async (id: number) => {
-    await api.deleteStock(id);
-    setSelectedStockIds((prev) => prev.filter((x) => x !== id));
-    await loadAll();
-    showToast('Removed pack from stock.');
-  };
+  const handleUpdateStock = async (id: number, input: UpdateStockInput) =>
+    runMutation(async () => {
+      const updated = await api.updateStock(id, input);
+      await loadAll();
+      showToast(`Updated ${updated.name}.`);
+    });
 
-  const handleCreateRecipe = async (input: CreateRecipeInput) => {
-    const created = await api.createRecipe(input);
-    await loadAll();
-    setRecipeTab(created.kind);
-    showToast(`Saved "${created.title}" to your Recipe Book!`);
-  };
+  const handleDeleteStock = async (id: number) =>
+    runMutation(async () => {
+      await api.deleteStock(id);
+      setSelectedStockIds((prev) => prev.filter((x) => x !== id));
+      await loadAll();
+      showToast('Removed pack from stock.');
+    });
+
+  const handleCreateRecipe = async (input: CreateRecipeInput) =>
+    runMutation(async () => {
+      const created = await api.createRecipe(input);
+      await loadAll();
+      setRecipeTab(created.kind);
+      showToast(`Saved "${created.title}" to your Recipe Book!`);
+    });
 
   const handleToggleFavorite = async (recipe: Recipe) => {
+    if (IS_STATIC_MODE) {
+      showToast('Read-only phone view — edit favourites on your computer!');
+      return;
+    }
     const nextFav = !recipe.isFavorite;
     setRecipes((prev) =>
       prev.map((r) => (r.id === recipe.id ? { ...r, isFavorite: nextFav } : r)),
@@ -243,42 +264,45 @@ export const App: React.FC = () => {
     }
   };
 
-  const handleCookRecipe = async (recipe: Recipe) => {
-    const result = await api.cookRecipe(recipe.id);
-    setStock(result.stock);
-    setRecipes(result.recipes);
-    if (activeWeekStart) {
-      setWeekPlan(await api.getWeekPlan(activeWeekStart));
-    }
-    closeRecipeModal();
-    const summary = result.used.map((u) => `-${u.deducted} ${u.name}`).join(', ');
-    showToast(summary ? `Cooked ${recipe.title}! (${summary})` : `Cooked ${recipe.title}!`);
-  };
-
-  const handleRestockBatch = async (recipe: Recipe) => {
-    const result = await api.restockFromBatch(recipe.id);
-    setStock(result.stock);
-    setRecipes(result.recipes);
-    if (activeWeekStart) {
-      setWeekPlan(await api.getWeekPlan(activeWeekStart));
-    }
-    if (recipeHistory.length > 1) {
-      goBackRecipe();
-    } else {
+  const handleCookRecipe = async (recipe: Recipe) =>
+    runMutation(async () => {
+      const result = await api.cookRecipe(recipe.id);
+      setStock(result.stock);
+      setRecipes(result.recipes);
+      if (activeWeekStart) {
+        setWeekPlan(await api.getWeekPlan(activeWeekStart));
+      }
       closeRecipeModal();
-    }
-    const summary = result.added
-      .map((a) => `+${a.added} ${a.name}${a.created ? ' (new pack!)' : ''}`)
-      .join(', ');
-    showToast(summary ? `Freezer stocked! (${summary})` : `Restocked from ${recipe.title}!`);
-  };
+      const summary = result.used.map((u) => `-${u.deducted} ${u.name}`).join(', ');
+      showToast(summary ? `Cooked ${recipe.title}! (${summary})` : `Cooked ${recipe.title}!`);
+    });
 
-  const handleDeleteRecipe = async (recipe: Recipe) => {
-    await api.deleteRecipe(recipe.id);
-    closeRecipeModal();
-    await loadAll();
-    showToast(`Deleted "${recipe.title}".`);
-  };
+  const handleRestockBatch = async (recipe: Recipe) =>
+    runMutation(async () => {
+      const result = await api.restockFromBatch(recipe.id);
+      setStock(result.stock);
+      setRecipes(result.recipes);
+      if (activeWeekStart) {
+        setWeekPlan(await api.getWeekPlan(activeWeekStart));
+      }
+      if (recipeHistory.length > 1) {
+        goBackRecipe();
+      } else {
+        closeRecipeModal();
+      }
+      const summary = result.added
+        .map((a) => `+${a.added} ${a.name}${a.created ? ' (new pack!)' : ''}`)
+        .join(', ');
+      showToast(summary ? `Freezer stocked! (${summary})` : `Restocked from ${recipe.title}!`);
+    });
+
+  const handleDeleteRecipe = async (recipe: Recipe) =>
+    runMutation(async () => {
+      await api.deleteRecipe(recipe.id);
+      closeRecipeModal();
+      await loadAll();
+      showToast(`Deleted "${recipe.title}".`);
+    });
 
   const handleSurpriseMe = () => {
     const candidates = recipes.filter((r) => r.kind === 'weeknight' && r.canMakeNow);
@@ -299,107 +323,119 @@ export const App: React.FC = () => {
   };
 
   // --- V2 Planner & Grocery Handlers ---
-  const handleAddPlanEntry = async (planDate: string, slot: MealSlot, recipeId: number) => {
-    const p = await api.addPlanEntry({ planDate, slot, recipeId });
-    setWeekPlan(p);
-    setActiveWeekStart(p.weekStart);
-    const r = recipes.find((x) => x.id === recipeId);
-    showToast(`Scheduled "${r?.title ?? 'meal'}" on your weekly plan!`);
-  };
+  const handleAddPlanEntry = async (planDate: string, slot: MealSlot, recipeId: number) =>
+    runMutation(async () => {
+      const p = await api.addPlanEntry({ planDate, slot, recipeId });
+      setWeekPlan(p);
+      setActiveWeekStart(p.weekStart);
+      const r = recipes.find((x) => x.id === recipeId);
+      showToast(`Scheduled "${r?.title ?? 'meal'}" on your weekly plan!`);
+    });
 
-  const handleScheduleRecipeToNextOpenSlot = async (recipe: Recipe) => {
-    if (!weekPlan) return;
-    let targetDate = weekPlan.weekStart;
-    let slot: MealSlot = recipe.kind === 'batch_cook' ? 'batch_cook' : 'dinner';
+  const handleScheduleRecipeToNextOpenSlot = async (recipe: Recipe) =>
+    runMutation(async () => {
+      if (!weekPlan) return;
+      let targetDate = weekPlan.weekStart;
+      let slot: MealSlot = recipe.kind === 'batch_cook' ? 'batch_cook' : 'dinner';
 
-    if (recipe.kind === 'batch_cook') {
-      const sun = addDaysLocal(weekPlan.weekStart, 6);
-      const sat = addDaysLocal(weekPlan.weekStart, 5);
-      const hasSun = weekPlan.entries.some((e) => e.planDate === sun && e.slot === 'batch_cook');
-      targetDate = hasSun ? sat : sun;
-    } else {
-      let found = false;
-      for (let i = 0; i < 7; i++) {
-        const d = addDaysLocal(weekPlan.weekStart, i);
-        if (!weekPlan.entries.some((e) => e.planDate === d && e.slot === 'dinner')) {
-          targetDate = d;
-          found = true;
-          break;
+      if (recipe.kind === 'batch_cook') {
+        const sun = addDaysLocal(weekPlan.weekStart, 6);
+        const sat = addDaysLocal(weekPlan.weekStart, 5);
+        const hasSun = weekPlan.entries.some((e) => e.planDate === sun && e.slot === 'batch_cook');
+        targetDate = hasSun ? sat : sun;
+      } else {
+        let found = false;
+        for (let i = 0; i < 7; i++) {
+          const d = addDaysLocal(weekPlan.weekStart, i);
+          if (!weekPlan.entries.some((e) => e.planDate === d && e.slot === 'dinner')) {
+            targetDate = d;
+            found = true;
+            break;
+          }
+        }
+        if (!found) {
+          slot = 'lunch';
         }
       }
-      if (!found) {
-        slot = 'lunch';
-      }
-    }
 
-    await handleAddPlanEntry(targetDate, slot, recipe.id);
-    closeRecipeModal();
-  };
-
-  const handleDeletePlanEntry = async (entryId: number) => {
-    const p = await api.deletePlanEntry(entryId);
-    setWeekPlan(p);
-    showToast('Removed from weekly plan.');
-  };
-
-  const handleCompletePlanEntry = async (entryId: number) => {
-    const res = await api.completePlanEntry(entryId);
-    setWeekPlan(res.plan);
-    setStock(res.stock);
-    setRecipes(res.recipes);
-    showToast(res.summary ? `Done! (${res.summary})` : 'Marked complete!');
-  };
-
-  const handleSuggestWeek = async (mode: AutoPlanMode, replaceExisting: boolean) => {
-    if (!weekPlan) return;
-    const p = await api.suggestWeekPlan({
-      weekStart: weekPlan.weekStart,
-      mode,
-      replaceExisting,
+      const p = await api.addPlanEntry({ planDate: targetDate, slot, recipeId: recipe.id });
+      setWeekPlan(p);
+      setActiveWeekStart(p.weekStart);
+      showToast(`Scheduled "${recipe.title}" on your weekly plan!`);
+      closeRecipeModal();
     });
-    setWeekPlan(p);
-    showToast(
-      `Planned ${p.variety.uniqueRecipes} varied meals across ${p.variety.uniqueCuisines} cuisines (${p.variety.sharedPerishablesCount} shared perishables)!`,
-    );
-  };
 
-  const handleClearWeek = async () => {
-    if (!weekPlan) return;
-    const p = await api.clearWeekPlan(weekPlan.weekStart);
-    setWeekPlan(p);
-    showToast('Cleared this week’s meal plan.');
-  };
-
-  const handleToggleGrocery = async (item: GroceryListItem) => {
-    if (!weekPlan) return;
-    const p = await api.toggleGroceryItem({
-      weekStart: weekPlan.weekStart,
-      key: item.key,
-      name: item.name,
-      aisle: item.aisle,
-      isPerishable: item.isPerishable,
-      isChecked: !item.isChecked,
+  const handleDeletePlanEntry = async (entryId: number) =>
+    runMutation(async () => {
+      const p = await api.deletePlanEntry(entryId);
+      setWeekPlan(p);
+      showToast('Removed from weekly plan.');
     });
-    setWeekPlan(p);
-  };
 
-  const handleAddManualGrocery = async (name: string, aisle: GroceryAisle, quantityNote?: string) => {
-    if (!weekPlan) return;
-    const p = await api.addManualGrocery({
-      weekStart: weekPlan.weekStart,
-      name,
-      aisle,
-      quantityNote,
+  const handleCompletePlanEntry = async (entryId: number) =>
+    runMutation(async () => {
+      const res = await api.completePlanEntry(entryId);
+      setWeekPlan(res.plan);
+      setStock(res.stock);
+      setRecipes(res.recipes);
+      showToast(res.summary ? `Done! (${res.summary})` : 'Marked complete!');
     });
-    setWeekPlan(p);
-    showToast(`Added "${name}" to your grocery list.`);
-  };
 
-  const handleDeleteManualGrocery = async (key: string) => {
-    if (!weekPlan) return;
-    const p = await api.deleteManualGrocery({ weekStart: weekPlan.weekStart, key });
-    setWeekPlan(p);
-  };
+  const handleSuggestWeek = async (mode: AutoPlanMode, replaceExisting: boolean) =>
+    runMutation(async () => {
+      if (!weekPlan) return;
+      const p = await api.suggestWeekPlan({
+        weekStart: weekPlan.weekStart,
+        mode,
+        replaceExisting,
+      });
+      setWeekPlan(p);
+      showToast(
+        `Planned ${p.variety.uniqueRecipes} varied meals across ${p.variety.uniqueCuisines} cuisines (${p.variety.sharedPerishablesCount} shared perishables)!`,
+      );
+    });
+
+  const handleClearWeek = async () =>
+    runMutation(async () => {
+      if (!weekPlan) return;
+      const p = await api.clearWeekPlan(weekPlan.weekStart);
+      setWeekPlan(p);
+      showToast('Cleared this week’s meal plan.');
+    });
+
+  const handleToggleGrocery = async (item: GroceryListItem) =>
+    runMutation(async () => {
+      if (!weekPlan) return;
+      const p = await api.toggleGroceryItem({
+        weekStart: weekPlan.weekStart,
+        key: item.key,
+        name: item.name,
+        aisle: item.aisle,
+        isPerishable: item.isPerishable,
+        isChecked: !item.isChecked,
+      });
+      setWeekPlan(p);
+    });
+
+  const handleAddManualGrocery = async (name: string, aisle: GroceryAisle, quantityNote?: string) =>
+    runMutation(async () => {
+      if (!weekPlan) return;
+      const p = await api.addManualGrocery({
+        weekStart: weekPlan.weekStart,
+        name,
+        aisle,
+        quantityNote,
+      });
+      setWeekPlan(p);
+      showToast(`Added "${name}" to your grocery list.`);
+    });
+
+  const handleDeleteManualGrocery = async (key: string) =>
+    runMutation(async () => {
+      if (!weekPlan) return;
+      const p = await api.deleteManualGrocery({ weekStart: weekPlan.weekStart, key });
+      setWeekPlan(p);
+    });
 
   return (
     <div
@@ -506,16 +542,25 @@ export const App: React.FC = () => {
             </button>
           </nav>
 
-          {/* Right Quick Reset */}
-          <button
-            type="button"
-            onClick={handleResetDemo}
-            className="order-2 md:order-3 inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF8] hover:bg-[#F5EBDC] border-2 border-[#44332A] px-2.5 sm:px-3 py-1.5 text-xs font-extrabold text-[#5E493D] ink-shadow-sm transition cursor-pointer"
-            title={`Restore starter stock & ${favCount} favourites`}
-          >
-            <RefreshCw className="w-3.5 h-3.5" />
-            <span className="hidden lg:inline">Reset Starter</span>
-          </button>
+          {/* Right Quick Reset (or Static Snapshot badge on GitHub Pages) */}
+          {IS_STATIC_MODE ? (
+            <span
+              className="order-2 md:order-3 inline-flex items-center gap-1.5 rounded-full bg-[#F5EBDC] border-2 border-[#44332A]/70 px-3 py-1.5 text-[11px] font-extrabold text-[#5E493D]"
+              title="Read-only GitHub Pages snapshot (grocery checkoffs save locally on your phone!)"
+            >
+              Read-only view
+            </span>
+          ) : (
+            <button
+              type="button"
+              onClick={handleResetDemo}
+              className="order-2 md:order-3 inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF8] hover:bg-[#F5EBDC] border-2 border-[#44332A] px-2.5 sm:px-3 py-1.5 text-xs font-extrabold text-[#5E493D] ink-shadow-sm transition cursor-pointer"
+              title={`Restore starter stock & ${favCount} favourites`}
+            >
+              <RefreshCw className="w-3.5 h-3.5" />
+              <span className="hidden lg:inline">Reset Starter</span>
+            </button>
+          )}
         </div>
 
         {/* Mobile Sub-Switcher when on Fridge & Matcher page (< lg) */}
