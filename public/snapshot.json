@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-21T14:54:05.335Z",
+  "exportedAt": "2026-12-21T19:43:56.946Z",
   "defaultWeekStart": "2026-12-21",
   "stock": [
     {
@@ -201,6 +201,60 @@
       "matchedRecipeCount": 1
     },
     {
+      "id": 126,
+      "slug": "rice-pudding",
+      "name": "Frozen rice pudding",
+      "kind": "full_meal",
+      "location": "freezer",
+      "shelf": "freezer_cubes",
+      "containerType": "souper_cube",
+      "quantity": 3,
+      "defrostingQty": 0,
+      "unit": "1/2-cup block",
+      "packSizeLabel": "1/2-cup Souper Cube",
+      "contentsNote": "Creamy vanilla-cinnamon rice pudding blocks — warm with a splash of milk & jam",
+      "accentColor": "#F3E7D3",
+      "spriteKey": "rice-pudding",
+      "frozenAt": "2026-12-20",
+      "matchedRecipeCount": 1
+    },
+    {
+      "id": 127,
+      "slug": "mash-and-peas",
+      "name": "Mash & peas",
+      "kind": "component",
+      "location": "freezer",
+      "shelf": "freezer_cubes",
+      "containerType": "souper_cube",
+      "quantity": 2,
+      "defrostingQty": 0,
+      "unit": "1-cup block",
+      "packSizeLabel": "1-cup Souper Cube",
+      "contentsNote": "Buttery mashed potatoes folded with sweet green peas — ready for breaded chicken & beef gravy",
+      "accentColor": "#C7D89B",
+      "spriteKey": "mash-and-peas",
+      "frozenAt": "2026-12-20",
+      "matchedRecipeCount": 4
+    },
+    {
+      "id": 128,
+      "slug": "rich-gravy-cubes",
+      "name": "Beef gravy",
+      "kind": "component",
+      "location": "freezer",
+      "shelf": "freezer_cubes",
+      "containerType": "souper_cube",
+      "quantity": 2,
+      "defrostingQty": 0,
+      "unit": "1/2-cup block",
+      "packSizeLabel": "1/2-cup Souper Cube",
+      "contentsNote": "Rich savoury beef & onion gravy — 1/2-cup blocks for breaded chicken, mash & peas, or kotleti",
+      "accentColor": "#6E4226",
+      "spriteKey": "gravy-corn-cubes",
+      "frozenAt": "2026-12-20",
+      "matchedRecipeCount": 3
+    },
+    {
       "id": 113,
       "slug": "velveted-beef-sirloin",
       "name": "Velveted beef sirloin",
@@ -298,11 +352,11 @@
       "location": "freezer",
       "shelf": "freezer_packs",
       "containerType": "flat_pack",
-      "quantity": 6,
+      "quantity": 0,
       "defrostingQty": 0,
       "unit": "handful",
       "packSizeLabel": "Freezer bag",
-      "contentsNote": "Sweet green frozen peas — toss into pasta, chicken & chorizo, or buttered alongside nuggs",
+      "contentsNote": "Sweet green frozen peas — finished bag! Restock on next grocery run",
       "accentColor": "#64A852",
       "spriteKey": "pea-parmesan-pasta",
       "frozenAt": "2026-12-09",
@@ -325,6 +379,24 @@
       "spriteKey": "chicken-nuggs",
       "frozenAt": "2026-12-12",
       "matchedRecipeCount": 1
+    },
+    {
+      "id": 129,
+      "slug": "crumbed-chicken",
+      "name": "Breaded chicken",
+      "kind": "component",
+      "location": "freezer",
+      "shelf": "freezer_packs",
+      "containerType": "flat_pack",
+      "quantity": 1,
+      "defrostingQty": 0,
+      "unit": "portion",
+      "packSizeLabel": "Flat freezer pack",
+      "contentsNote": "1 portion flat-pack breaded chicken — air-fry straight from frozen for mash, peas & beef gravy!",
+      "accentColor": "#D49442",
+      "spriteKey": "mash-and-peas",
+      "frozenAt": "2026-12-20",
+      "matchedRecipeCount": 2
     },
     {
       "id": 120,
@@ -461,7 +533,7 @@
       ],
       "ingredients": [
         {
-          "id": 5462,
+          "id": 5784,
           "recipeId": 298,
           "stockItemId": 102,
           "componentSlug": "mexican-chicken-adobo",
@@ -480,7 +552,7 @@
           "sourceBatchRecipeTitle": "Weekend Mexican Chicken Adobo Batch"
         },
         {
-          "id": 5463,
+          "id": 5785,
           "recipeId": 298,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -499,7 +571,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5464,
+          "id": 5786,
           "recipeId": 298,
           "stockItemId": 125,
           "componentSlug": "mature-cheddar",
@@ -518,7 +590,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5465,
+          "id": 5787,
           "recipeId": 298,
           "stockItemId": 124,
           "componentSlug": "kalamata-olives",
@@ -537,7 +609,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5466,
+          "id": 5788,
           "recipeId": 298,
           "stockItemId": null,
           "componentSlug": null,
@@ -554,7 +626,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5467,
+          "id": 5789,
           "recipeId": 298,
           "stockItemId": null,
           "componentSlug": null,
@@ -601,7 +673,7 @@
       ],
       "ingredients": [
         {
-          "id": 5468,
+          "id": 5790,
           "recipeId": 299,
           "stockItemId": 102,
           "componentSlug": "mexican-chicken-adobo",
@@ -620,7 +692,7 @@
           "sourceBatchRecipeTitle": "Weekend Mexican Chicken Adobo Batch"
         },
         {
-          "id": 5469,
+          "id": 5791,
           "recipeId": 299,
           "stockItemId": null,
           "componentSlug": null,
@@ -637,7 +709,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5470,
+          "id": 5792,
           "recipeId": 299,
           "stockItemId": null,
           "componentSlug": null,
@@ -685,7 +757,7 @@
       ],
       "ingredients": [
         {
-          "id": 5471,
+          "id": 5793,
           "recipeId": 300,
           "stockItemId": 103,
           "componentSlug": "adobo-sauce-only",
@@ -704,7 +776,7 @@
           "sourceBatchRecipeTitle": "Weekend Mexican Chicken Adobo Batch"
         },
         {
-          "id": 5472,
+          "id": 5794,
           "recipeId": 300,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -723,7 +795,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5473,
+          "id": 5795,
           "recipeId": 300,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -742,7 +814,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5474,
+          "id": 5796,
           "recipeId": 300,
           "stockItemId": null,
           "componentSlug": null,
@@ -759,7 +831,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5475,
+          "id": 5797,
           "recipeId": 300,
           "stockItemId": null,
           "componentSlug": null,
@@ -806,7 +878,7 @@
       ],
       "ingredients": [
         {
-          "id": 5476,
+          "id": 5798,
           "recipeId": 301,
           "stockItemId": 105,
           "componentSlug": "sushi-bake",
@@ -825,7 +897,7 @@
           "sourceBatchRecipeTitle": "Sushi Bake Souper Cube Tray"
         },
         {
-          "id": 5477,
+          "id": 5799,
           "recipeId": 301,
           "stockItemId": null,
           "componentSlug": null,
@@ -842,7 +914,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5478,
+          "id": 5800,
           "recipeId": 301,
           "stockItemId": null,
           "componentSlug": null,
@@ -890,7 +962,7 @@
       ],
       "ingredients": [
         {
-          "id": 5479,
+          "id": 5801,
           "recipeId": 302,
           "stockItemId": 106,
           "componentSlug": "frozen-hot-pot-cubes",
@@ -909,7 +981,7 @@
           "sourceBatchRecipeTitle": "Solo Hot Pot Souper Cube Assembly"
         },
         {
-          "id": 5480,
+          "id": 5802,
           "recipeId": 302,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -928,7 +1000,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5481,
+          "id": 5803,
           "recipeId": 302,
           "stockItemId": null,
           "componentSlug": null,
@@ -975,7 +1047,7 @@
       ],
       "ingredients": [
         {
-          "id": 5482,
+          "id": 5804,
           "recipeId": 303,
           "stockItemId": 120,
           "componentSlug": "cooked-baked-salmon",
@@ -994,7 +1066,7 @@
           "sourceBatchRecipeTitle": "Sheet-Pan Lemon-Herb Baked Salmon Prep"
         },
         {
-          "id": 5483,
+          "id": 5805,
           "recipeId": 303,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -1013,7 +1085,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5484,
+          "id": 5806,
           "recipeId": 303,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -1032,7 +1104,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5485,
+          "id": 5807,
           "recipeId": 303,
           "stockItemId": null,
           "componentSlug": "blanched-kale-spinach",
@@ -1051,7 +1123,7 @@
           "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
         },
         {
-          "id": 5486,
+          "id": 5808,
           "recipeId": 303,
           "stockItemId": null,
           "componentSlug": null,
@@ -1068,7 +1140,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5487,
+          "id": 5809,
           "recipeId": 303,
           "stockItemId": null,
           "componentSlug": null,
@@ -1085,7 +1157,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5488,
+          "id": 5810,
           "recipeId": 303,
           "stockItemId": null,
           "componentSlug": null,
@@ -1132,7 +1204,7 @@
       ],
       "ingredients": [
         {
-          "id": 5489,
+          "id": 5811,
           "recipeId": 304,
           "stockItemId": 120,
           "componentSlug": "cooked-baked-salmon",
@@ -1151,7 +1223,7 @@
           "sourceBatchRecipeTitle": "Sheet-Pan Lemon-Herb Baked Salmon Prep"
         },
         {
-          "id": 5490,
+          "id": 5812,
           "recipeId": 304,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -1170,7 +1242,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5491,
+          "id": 5813,
           "recipeId": 304,
           "stockItemId": null,
           "componentSlug": null,
@@ -1217,7 +1289,7 @@
       ],
       "ingredients": [
         {
-          "id": 5492,
+          "id": 5814,
           "recipeId": 305,
           "stockItemId": 113,
           "componentSlug": "velveted-beef-sirloin",
@@ -1236,7 +1308,7 @@
           "sourceBatchRecipeTitle": "Velveted Thin-Sliced Beef Sirloin Prep"
         },
         {
-          "id": 5493,
+          "id": 5815,
           "recipeId": 305,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -1255,7 +1327,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5494,
+          "id": 5816,
           "recipeId": 305,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -1274,7 +1346,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5495,
+          "id": 5817,
           "recipeId": 305,
           "stockItemId": null,
           "componentSlug": null,
@@ -1321,7 +1393,7 @@
       ],
       "ingredients": [
         {
-          "id": 5496,
+          "id": 5818,
           "recipeId": 306,
           "stockItemId": 114,
           "componentSlug": "dumpling-meat-mix",
@@ -1340,7 +1412,7 @@
           "sourceBatchRecipeTitle": "Pork & Prawn Dumpling Filling Batch"
         },
         {
-          "id": 5497,
+          "id": 5819,
           "recipeId": 306,
           "stockItemId": null,
           "componentSlug": null,
@@ -1357,7 +1429,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5498,
+          "id": 5820,
           "recipeId": 306,
           "stockItemId": null,
           "componentSlug": null,
@@ -1404,7 +1476,7 @@
       ],
       "ingredients": [
         {
-          "id": 5499,
+          "id": 5821,
           "recipeId": 307,
           "stockItemId": 114,
           "componentSlug": "dumpling-meat-mix",
@@ -1423,7 +1495,7 @@
           "sourceBatchRecipeTitle": "Pork & Prawn Dumpling Filling Batch"
         },
         {
-          "id": 5500,
+          "id": 5822,
           "recipeId": 307,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -1442,7 +1514,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5501,
+          "id": 5823,
           "recipeId": 307,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -1461,7 +1533,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5502,
+          "id": 5824,
           "recipeId": 307,
           "stockItemId": null,
           "componentSlug": null,
@@ -1478,7 +1550,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5503,
+          "id": 5825,
           "recipeId": 307,
           "stockItemId": null,
           "componentSlug": null,
@@ -1525,7 +1597,7 @@
       ],
       "ingredients": [
         {
-          "id": 5504,
+          "id": 5826,
           "recipeId": 308,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -1544,7 +1616,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5505,
+          "id": 5827,
           "recipeId": 308,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -1563,7 +1635,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5506,
+          "id": 5828,
           "recipeId": 308,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -1582,7 +1654,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5507,
+          "id": 5829,
           "recipeId": 308,
           "stockItemId": null,
           "componentSlug": null,
@@ -1630,7 +1702,7 @@
       ],
       "ingredients": [
         {
-          "id": 5641,
+          "id": 5964,
           "recipeId": 351,
           "stockItemId": 109,
           "componentSlug": "sausage-kale-sauce",
@@ -1649,7 +1721,7 @@
           "sourceBatchRecipeTitle": "Sausage, White Wine & Kale Pasta Sauce Batch"
         },
         {
-          "id": 5642,
+          "id": 5965,
           "recipeId": 351,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -1668,7 +1740,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5643,
+          "id": 5966,
           "recipeId": 351,
           "stockItemId": null,
           "componentSlug": null,
@@ -1716,7 +1788,7 @@
       ],
       "ingredients": [
         {
-          "id": 5644,
+          "id": 5967,
           "recipeId": 352,
           "stockItemId": 123,
           "componentSlug": "jar-of-capers",
@@ -1735,7 +1807,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5645,
+          "id": 5968,
           "recipeId": 352,
           "stockItemId": 124,
           "componentSlug": "kalamata-olives",
@@ -1754,7 +1826,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5646,
+          "id": 5969,
           "recipeId": 352,
           "stockItemId": 125,
           "componentSlug": "mature-cheddar",
@@ -1773,7 +1845,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5647,
+          "id": 5970,
           "recipeId": 352,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -1792,7 +1864,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5648,
+          "id": 5971,
           "recipeId": 352,
           "stockItemId": 121,
           "componentSlug": "fresh-kale",
@@ -1811,7 +1883,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5649,
+          "id": 5972,
           "recipeId": 352,
           "stockItemId": null,
           "componentSlug": "blanched-kale-spinach",
@@ -1830,7 +1902,7 @@
           "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
         },
         {
-          "id": 5650,
+          "id": 5973,
           "recipeId": 352,
           "stockItemId": null,
           "componentSlug": null,
@@ -1847,7 +1919,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5651,
+          "id": 5974,
           "recipeId": 352,
           "stockItemId": null,
           "componentSlug": null,
@@ -1864,7 +1936,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5652,
+          "id": 5975,
           "recipeId": 352,
           "stockItemId": null,
           "componentSlug": null,
@@ -1912,7 +1984,7 @@
       ],
       "ingredients": [
         {
-          "id": 5681,
+          "id": 6004,
           "recipeId": 360,
           "stockItemId": 117,
           "componentSlug": "frozen-sausages",
@@ -1931,7 +2003,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5682,
+          "id": 6005,
           "recipeId": 360,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -1950,7 +2022,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5683,
+          "id": 6006,
           "recipeId": 360,
           "stockItemId": 125,
           "componentSlug": "mature-cheddar",
@@ -1969,7 +2041,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5684,
+          "id": 6007,
           "recipeId": 360,
           "stockItemId": 111,
           "componentSlug": "kimchi-pork",
@@ -1988,7 +2060,7 @@
           "sourceBatchRecipeTitle": "Spicy Braised Kimchi Pork (Kimchi Jjim) Batch"
         },
         {
-          "id": 5685,
+          "id": 6008,
           "recipeId": 360,
           "stockItemId": null,
           "componentSlug": null,
@@ -2005,7 +2077,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5686,
+          "id": 6009,
           "recipeId": 360,
           "stockItemId": null,
           "componentSlug": null,
@@ -2053,7 +2125,7 @@
       ],
       "ingredients": [
         {
-          "id": 5687,
+          "id": 6010,
           "recipeId": 361,
           "stockItemId": 110,
           "componentSlug": "chicken-chorizo",
@@ -2072,7 +2144,7 @@
           "sourceBatchRecipeTitle": "Smoky Chicken & Chorizo Stew Batch"
         },
         {
-          "id": 5688,
+          "id": 6011,
           "recipeId": 361,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -2091,7 +2163,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5689,
+          "id": 6012,
           "recipeId": 361,
           "stockItemId": 118,
           "componentSlug": "frozen-peas",
@@ -2103,14 +2175,14 @@
           "isFreshAddon": false,
           "isBatchComponent": true,
           "stockItemName": "Frozen peas",
-          "stockAvailableQty": 6,
+          "stockAvailableQty": 0,
           "stockDefrostingQty": 0,
-          "stockSatisfied": true,
+          "stockSatisfied": false,
           "sourceBatchRecipeId": null,
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5690,
+          "id": 6013,
           "recipeId": 361,
           "stockItemId": null,
           "componentSlug": null,
@@ -2129,8 +2201,8 @@
       ],
       "yields": [],
       "stockedRequiredCount": 3,
-      "stockedSatisfiedCount": 3,
-      "canMakeNow": true,
+      "stockedSatisfiedCount": 2,
+      "canMakeNow": false,
       "hasDefrostingItem": false
     },
     {
@@ -2158,7 +2230,7 @@
       ],
       "ingredients": [
         {
-          "id": 5691,
+          "id": 6014,
           "recipeId": 362,
           "stockItemId": 111,
           "componentSlug": "kimchi-pork",
@@ -2177,7 +2249,7 @@
           "sourceBatchRecipeTitle": "Spicy Braised Kimchi Pork (Kimchi Jjim) Batch"
         },
         {
-          "id": 5692,
+          "id": 6015,
           "recipeId": 362,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -2196,7 +2268,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5693,
+          "id": 6016,
           "recipeId": 362,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -2215,7 +2287,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5694,
+          "id": 6017,
           "recipeId": 362,
           "stockItemId": null,
           "componentSlug": null,
@@ -2263,7 +2335,7 @@
       ],
       "ingredients": [
         {
-          "id": 5695,
+          "id": 6018,
           "recipeId": 363,
           "stockItemId": 112,
           "componentSlug": "beef-chilli",
@@ -2282,7 +2354,7 @@
           "sourceBatchRecipeTitle": "Slow-Simmered Rich Beef Chilli Batch"
         },
         {
-          "id": 5696,
+          "id": 6019,
           "recipeId": 363,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -2301,7 +2373,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5697,
+          "id": 6020,
           "recipeId": 363,
           "stockItemId": 125,
           "componentSlug": "mature-cheddar",
@@ -2320,7 +2392,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5698,
+          "id": 6021,
           "recipeId": 363,
           "stockItemId": null,
           "componentSlug": null,
@@ -2367,7 +2439,7 @@
       ],
       "ingredients": [
         {
-          "id": 5508,
+          "id": 5830,
           "recipeId": 309,
           "stockItemId": null,
           "componentSlug": null,
@@ -2384,7 +2456,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5509,
+          "id": 5831,
           "recipeId": 309,
           "stockItemId": null,
           "componentSlug": null,
@@ -2401,7 +2473,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5510,
+          "id": 5832,
           "recipeId": 309,
           "stockItemId": null,
           "componentSlug": null,
@@ -2420,7 +2492,7 @@
       ],
       "yields": [
         {
-          "id": 665,
+          "id": 703,
           "recipeId": 309,
           "stockItemId": 102,
           "yieldSlug": "mexican-chicken-adobo",
@@ -2433,7 +2505,7 @@
           "yieldAccentColor": "#C85A3B"
         },
         {
-          "id": 666,
+          "id": 704,
           "recipeId": 309,
           "stockItemId": 103,
           "yieldSlug": "adobo-sauce-only",
@@ -2475,7 +2547,7 @@
       ],
       "ingredients": [
         {
-          "id": 5511,
+          "id": 5833,
           "recipeId": 310,
           "stockItemId": null,
           "componentSlug": null,
@@ -2492,7 +2564,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5512,
+          "id": 5834,
           "recipeId": 310,
           "stockItemId": null,
           "componentSlug": null,
@@ -2509,7 +2581,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5513,
+          "id": 5835,
           "recipeId": 310,
           "stockItemId": null,
           "componentSlug": null,
@@ -2528,7 +2600,7 @@
       ],
       "yields": [
         {
-          "id": 667,
+          "id": 705,
           "recipeId": 310,
           "stockItemId": 106,
           "yieldSlug": "frozen-hot-pot-cubes",
@@ -2570,7 +2642,7 @@
       ],
       "ingredients": [
         {
-          "id": 5514,
+          "id": 5836,
           "recipeId": 311,
           "stockItemId": null,
           "componentSlug": null,
@@ -2587,7 +2659,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5515,
+          "id": 5837,
           "recipeId": 311,
           "stockItemId": null,
           "componentSlug": null,
@@ -2604,7 +2676,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5516,
+          "id": 5838,
           "recipeId": 311,
           "stockItemId": null,
           "componentSlug": null,
@@ -2623,7 +2695,7 @@
       ],
       "yields": [
         {
-          "id": 668,
+          "id": 706,
           "recipeId": 311,
           "stockItemId": 114,
           "yieldSlug": "dumpling-meat-mix",
@@ -2665,7 +2737,7 @@
       ],
       "ingredients": [
         {
-          "id": 5517,
+          "id": 5839,
           "recipeId": 312,
           "stockItemId": 102,
           "componentSlug": "mexican-chicken-adobo",
@@ -2684,7 +2756,7 @@
           "sourceBatchRecipeTitle": "Weekend Mexican Chicken Adobo Batch"
         },
         {
-          "id": 5518,
+          "id": 5840,
           "recipeId": 312,
           "stockItemId": 125,
           "componentSlug": "mature-cheddar",
@@ -2703,7 +2775,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5519,
+          "id": 5841,
           "recipeId": 312,
           "stockItemId": null,
           "componentSlug": null,
@@ -2720,7 +2792,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5520,
+          "id": 5842,
           "recipeId": 312,
           "stockItemId": null,
           "componentSlug": null,
@@ -2767,7 +2839,7 @@
       ],
       "ingredients": [
         {
-          "id": 5521,
+          "id": 5843,
           "recipeId": 313,
           "stockItemId": 103,
           "componentSlug": "adobo-sauce-only",
@@ -2786,7 +2858,7 @@
           "sourceBatchRecipeTitle": "Weekend Mexican Chicken Adobo Batch"
         },
         {
-          "id": 5522,
+          "id": 5844,
           "recipeId": 313,
           "stockItemId": null,
           "componentSlug": null,
@@ -2803,7 +2875,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5523,
+          "id": 5845,
           "recipeId": 313,
           "stockItemId": null,
           "componentSlug": null,
@@ -2850,7 +2922,7 @@
       ],
       "ingredients": [
         {
-          "id": 5524,
+          "id": 5846,
           "recipeId": 314,
           "stockItemId": 120,
           "componentSlug": "cooked-baked-salmon",
@@ -2869,7 +2941,7 @@
           "sourceBatchRecipeTitle": "Sheet-Pan Lemon-Herb Baked Salmon Prep"
         },
         {
-          "id": 5525,
+          "id": 5847,
           "recipeId": 314,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -2888,7 +2960,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5526,
+          "id": 5848,
           "recipeId": 314,
           "stockItemId": null,
           "componentSlug": null,
@@ -2935,7 +3007,7 @@
       ],
       "ingredients": [
         {
-          "id": 5527,
+          "id": 5849,
           "recipeId": 315,
           "stockItemId": 114,
           "componentSlug": "dumpling-meat-mix",
@@ -2954,7 +3026,7 @@
           "sourceBatchRecipeTitle": "Pork & Prawn Dumpling Filling Batch"
         },
         {
-          "id": 5528,
+          "id": 5850,
           "recipeId": 315,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -2973,7 +3045,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5529,
+          "id": 5851,
           "recipeId": 315,
           "stockItemId": null,
           "componentSlug": null,
@@ -3020,7 +3092,7 @@
       ],
       "ingredients": [
         {
-          "id": 5530,
+          "id": 5852,
           "recipeId": 316,
           "stockItemId": 114,
           "componentSlug": "dumpling-meat-mix",
@@ -3039,7 +3111,7 @@
           "sourceBatchRecipeTitle": "Pork & Prawn Dumpling Filling Batch"
         },
         {
-          "id": 5531,
+          "id": 5853,
           "recipeId": 316,
           "stockItemId": null,
           "componentSlug": null,
@@ -3056,7 +3128,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5532,
+          "id": 5854,
           "recipeId": 316,
           "stockItemId": null,
           "componentSlug": null,
@@ -3103,7 +3175,7 @@
       ],
       "ingredients": [
         {
-          "id": 5533,
+          "id": 5855,
           "recipeId": 317,
           "stockItemId": 113,
           "componentSlug": "velveted-beef-sirloin",
@@ -3122,7 +3194,7 @@
           "sourceBatchRecipeTitle": "Velveted Thin-Sliced Beef Sirloin Prep"
         },
         {
-          "id": 5534,
+          "id": 5856,
           "recipeId": 317,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -3141,7 +3213,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5535,
+          "id": 5857,
           "recipeId": 317,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -3160,7 +3232,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5536,
+          "id": 5858,
           "recipeId": 317,
           "stockItemId": null,
           "componentSlug": null,
@@ -3208,7 +3280,7 @@
       ],
       "ingredients": [
         {
-          "id": 5537,
+          "id": 5859,
           "recipeId": 318,
           "stockItemId": null,
           "componentSlug": "japanese-golden-curry",
@@ -3227,7 +3299,7 @@
           "sourceBatchRecipeTitle": "Japanese Golden Curry Souper Cubes"
         },
         {
-          "id": 5538,
+          "id": 5860,
           "recipeId": 318,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -3246,7 +3318,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5539,
+          "id": 5861,
           "recipeId": 318,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -3265,7 +3337,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5540,
+          "id": 5862,
           "recipeId": 318,
           "stockItemId": null,
           "componentSlug": null,
@@ -3313,7 +3385,7 @@
       ],
       "ingredients": [
         {
-          "id": 5541,
+          "id": 5863,
           "recipeId": 319,
           "stockItemId": null,
           "componentSlug": "spiced-pork-mince",
@@ -3332,7 +3404,7 @@
           "sourceBatchRecipeTitle": "Savory Spiced Pork Mince (Niku Miso) Cubes"
         },
         {
-          "id": 5542,
+          "id": 5864,
           "recipeId": 319,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -3351,7 +3423,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5543,
+          "id": 5865,
           "recipeId": 319,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -3370,7 +3442,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5544,
+          "id": 5866,
           "recipeId": 319,
           "stockItemId": null,
           "componentSlug": null,
@@ -3417,7 +3489,7 @@
       ],
       "ingredients": [
         {
-          "id": 5545,
+          "id": 5867,
           "recipeId": 320,
           "stockItemId": null,
           "componentSlug": "mashed-potatoes",
@@ -3436,7 +3508,7 @@
           "sourceBatchRecipeTitle": "Buttery Garlic Mashed Potato Cubes"
         },
         {
-          "id": 5546,
+          "id": 5868,
           "recipeId": 320,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -3455,7 +3527,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5547,
+          "id": 5869,
           "recipeId": 320,
           "stockItemId": null,
           "componentSlug": null,
@@ -3503,7 +3575,7 @@
       ],
       "ingredients": [
         {
-          "id": 5548,
+          "id": 5870,
           "recipeId": 321,
           "stockItemId": null,
           "componentSlug": "roasted-tomato-soup",
@@ -3522,7 +3594,7 @@
           "sourceBatchRecipeTitle": "Roasted Tomato & Garlic Soup Cubes"
         },
         {
-          "id": 5549,
+          "id": 5871,
           "recipeId": 321,
           "stockItemId": 125,
           "componentSlug": "mature-cheddar",
@@ -3541,7 +3613,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5550,
+          "id": 5872,
           "recipeId": 321,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -3560,7 +3632,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5551,
+          "id": 5873,
           "recipeId": 321,
           "stockItemId": null,
           "componentSlug": null,
@@ -3577,7 +3649,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5552,
+          "id": 5874,
           "recipeId": 321,
           "stockItemId": null,
           "componentSlug": null,
@@ -3624,7 +3696,7 @@
       ],
       "ingredients": [
         {
-          "id": 5553,
+          "id": 5875,
           "recipeId": 322,
           "stockItemId": null,
           "componentSlug": "slow-braised-beef-ragu",
@@ -3643,7 +3715,7 @@
           "sourceBatchRecipeTitle": "Slow-Simmered Beef Ragu Batch"
         },
         {
-          "id": 5554,
+          "id": 5876,
           "recipeId": 322,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -3662,7 +3734,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5555,
+          "id": 5877,
           "recipeId": 322,
           "stockItemId": null,
           "componentSlug": null,
@@ -3679,7 +3751,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5556,
+          "id": 5878,
           "recipeId": 322,
           "stockItemId": null,
           "componentSlug": null,
@@ -3728,7 +3800,7 @@
       ],
       "ingredients": [
         {
-          "id": 5557,
+          "id": 5879,
           "recipeId": 323,
           "stockItemId": null,
           "componentSlug": "spiced-pork-mince",
@@ -3747,7 +3819,7 @@
           "sourceBatchRecipeTitle": "Savory Spiced Pork Mince (Niku Miso) Cubes"
         },
         {
-          "id": 5558,
+          "id": 5880,
           "recipeId": 323,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -3766,7 +3838,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5559,
+          "id": 5881,
           "recipeId": 323,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -3785,7 +3857,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5560,
+          "id": 5882,
           "recipeId": 323,
           "stockItemId": null,
           "componentSlug": null,
@@ -3802,7 +3874,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5561,
+          "id": 5883,
           "recipeId": 323,
           "stockItemId": null,
           "componentSlug": null,
@@ -3850,7 +3922,7 @@
       ],
       "ingredients": [
         {
-          "id": 5562,
+          "id": 5884,
           "recipeId": 324,
           "stockItemId": null,
           "componentSlug": "gochujang-pork-packs",
@@ -3869,7 +3941,7 @@
           "sourceBatchRecipeTitle": "Spicy Gochujang Pork Flat Packs"
         },
         {
-          "id": 5563,
+          "id": 5885,
           "recipeId": 324,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -3888,7 +3960,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5564,
+          "id": 5886,
           "recipeId": 324,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -3907,7 +3979,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5565,
+          "id": 5887,
           "recipeId": 324,
           "stockItemId": null,
           "componentSlug": null,
@@ -3955,7 +4027,7 @@
       ],
       "ingredients": [
         {
-          "id": 5600,
+          "id": 5922,
           "recipeId": 338,
           "stockItemId": null,
           "componentSlug": "syrniki-cakes",
@@ -3974,7 +4046,7 @@
           "sourceBatchRecipeTitle": "Russian Syrniki (Tvorog Cakes) Batch"
         },
         {
-          "id": 5601,
+          "id": 5923,
           "recipeId": 338,
           "stockItemId": null,
           "componentSlug": null,
@@ -3991,7 +4063,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5602,
+          "id": 5924,
           "recipeId": 338,
           "stockItemId": null,
           "componentSlug": null,
@@ -4039,7 +4111,7 @@
       ],
       "ingredients": [
         {
-          "id": 5603,
+          "id": 5925,
           "recipeId": 339,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -4058,7 +4130,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5604,
+          "id": 5926,
           "recipeId": 339,
           "stockItemId": null,
           "componentSlug": "chicken-meatballs",
@@ -4077,7 +4149,7 @@
           "sourceBatchRecipeTitle": "Tender Mini Chicken Meatballs (Frikadelki)"
         },
         {
-          "id": 5605,
+          "id": 5927,
           "recipeId": 339,
           "stockItemId": null,
           "componentSlug": "mirepoix-blocks",
@@ -4096,7 +4168,7 @@
           "sourceBatchRecipeTitle": "Classic Mirepoix / Soffritto Freezer Prep"
         },
         {
-          "id": 5606,
+          "id": 5928,
           "recipeId": 339,
           "stockItemId": null,
           "componentSlug": "dill-ice-cubes",
@@ -4115,7 +4187,7 @@
           "sourceBatchRecipeTitle": "Fresh Dill & Olive Oil Flavor Ice Cubes"
         },
         {
-          "id": 5607,
+          "id": 5929,
           "recipeId": 339,
           "stockItemId": null,
           "componentSlug": null,
@@ -4132,7 +4204,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5608,
+          "id": 5930,
           "recipeId": 339,
           "stockItemId": null,
           "componentSlug": null,
@@ -4180,7 +4252,7 @@
       ],
       "ingredients": [
         {
-          "id": 5609,
+          "id": 5931,
           "recipeId": 340,
           "stockItemId": null,
           "componentSlug": "shchi-soup",
@@ -4199,7 +4271,7 @@
           "sourceBatchRecipeTitle": "Classic Shchi (Sour Cabbage & Meatball Soup)"
         },
         {
-          "id": 5610,
+          "id": 5932,
           "recipeId": 340,
           "stockItemId": null,
           "componentSlug": "dill-ice-cubes",
@@ -4218,7 +4290,7 @@
           "sourceBatchRecipeTitle": "Fresh Dill & Olive Oil Flavor Ice Cubes"
         },
         {
-          "id": 5611,
+          "id": 5933,
           "recipeId": 340,
           "stockItemId": null,
           "componentSlug": null,
@@ -4266,7 +4338,7 @@
       ],
       "ingredients": [
         {
-          "id": 5612,
+          "id": 5934,
           "recipeId": 341,
           "stockItemId": null,
           "componentSlug": "beef-pork-kotleti",
@@ -4285,11 +4357,11 @@
           "sourceBatchRecipeTitle": "Russian Beef & Pork Kotleti Batch"
         },
         {
-          "id": 5613,
+          "id": 5935,
           "recipeId": 341,
           "stockItemId": null,
           "componentSlug": "mashed-potatoes",
-          "altGroup": null,
+          "altGroup": "mash",
           "name": "Mashed potatoes",
           "amountQty": 1,
           "amountUnit": "1-cup block",
@@ -4304,7 +4376,26 @@
           "sourceBatchRecipeTitle": "Buttery Garlic Mashed Potato Cubes"
         },
         {
-          "id": 5614,
+          "id": 5936,
+          "recipeId": 341,
+          "stockItemId": 127,
+          "componentSlug": "mash-and-peas",
+          "altGroup": "mash",
+          "name": "Mash & peas",
+          "amountQty": 1,
+          "amountUnit": "1-cup block",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Mash & peas",
+          "stockAvailableQty": 2,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 392,
+          "sourceBatchRecipeTitle": "Buttery Mash & Sweet Peas Souper Cubes"
+        },
+        {
+          "id": 5937,
           "recipeId": 341,
           "stockItemId": null,
           "componentSlug": "dill-ice-cubes",
@@ -4323,7 +4414,7 @@
           "sourceBatchRecipeTitle": "Fresh Dill & Olive Oil Flavor Ice Cubes"
         },
         {
-          "id": 5615,
+          "id": 5938,
           "recipeId": 341,
           "stockItemId": null,
           "componentSlug": null,
@@ -4342,7 +4433,7 @@
       ],
       "yields": [],
       "stockedRequiredCount": 2,
-      "stockedSatisfiedCount": 0,
+      "stockedSatisfiedCount": 1,
       "canMakeNow": false,
       "hasDefrostingItem": false
     },
@@ -4370,7 +4461,7 @@
       ],
       "ingredients": [
         {
-          "id": 5616,
+          "id": 5939,
           "recipeId": 342,
           "stockItemId": null,
           "componentSlug": "beef-pork-kotleti",
@@ -4389,7 +4480,7 @@
           "sourceBatchRecipeTitle": "Russian Beef & Pork Kotleti Batch"
         },
         {
-          "id": 5617,
+          "id": 5940,
           "recipeId": 342,
           "stockItemId": null,
           "componentSlug": "cooked-buckwheat",
@@ -4408,7 +4499,7 @@
           "sourceBatchRecipeTitle": "Fluffy Cooked Buckwheat (1/2-Cup Blocks)"
         },
         {
-          "id": 5618,
+          "id": 5941,
           "recipeId": 342,
           "stockItemId": null,
           "componentSlug": "dill-ice-cubes",
@@ -4427,7 +4518,7 @@
           "sourceBatchRecipeTitle": "Fresh Dill & Olive Oil Flavor Ice Cubes"
         },
         {
-          "id": 5619,
+          "id": 5942,
           "recipeId": 342,
           "stockItemId": null,
           "componentSlug": null,
@@ -4475,7 +4566,7 @@
       ],
       "ingredients": [
         {
-          "id": 5620,
+          "id": 5943,
           "recipeId": 343,
           "stockItemId": null,
           "componentSlug": "cooked-buckwheat",
@@ -4494,7 +4585,7 @@
           "sourceBatchRecipeTitle": "Fluffy Cooked Buckwheat (1/2-Cup Blocks)"
         },
         {
-          "id": 5621,
+          "id": 5944,
           "recipeId": 343,
           "stockItemId": null,
           "componentSlug": null,
@@ -4542,7 +4633,7 @@
       ],
       "ingredients": [
         {
-          "id": 5622,
+          "id": 5945,
           "recipeId": 344,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -4561,7 +4652,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5623,
+          "id": 5946,
           "recipeId": 344,
           "stockItemId": null,
           "componentSlug": "chicken-meatballs",
@@ -4580,7 +4671,7 @@
           "sourceBatchRecipeTitle": "Tender Mini Chicken Meatballs (Frikadelki)"
         },
         {
-          "id": 5624,
+          "id": 5947,
           "recipeId": 344,
           "stockItemId": null,
           "componentSlug": "mirepoix-blocks",
@@ -4599,7 +4690,7 @@
           "sourceBatchRecipeTitle": "Classic Mirepoix / Soffritto Freezer Prep"
         },
         {
-          "id": 5625,
+          "id": 5948,
           "recipeId": 344,
           "stockItemId": null,
           "componentSlug": "dill-ice-cubes",
@@ -4618,7 +4709,7 @@
           "sourceBatchRecipeTitle": "Fresh Dill & Olive Oil Flavor Ice Cubes"
         },
         {
-          "id": 5626,
+          "id": 5949,
           "recipeId": 344,
           "stockItemId": null,
           "componentSlug": null,
@@ -4666,7 +4757,7 @@
       ],
       "ingredients": [
         {
-          "id": 5653,
+          "id": 5976,
           "recipeId": 353,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -4685,7 +4776,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5654,
+          "id": 5977,
           "recipeId": 353,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -4704,7 +4795,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5655,
+          "id": 5978,
           "recipeId": 353,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -4723,7 +4814,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5656,
+          "id": 5979,
           "recipeId": 353,
           "stockItemId": 121,
           "componentSlug": "fresh-kale",
@@ -4742,7 +4833,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5657,
+          "id": 5980,
           "recipeId": 353,
           "stockItemId": null,
           "componentSlug": "blanched-kale-spinach",
@@ -4761,7 +4852,7 @@
           "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
         },
         {
-          "id": 5658,
+          "id": 5981,
           "recipeId": 353,
           "stockItemId": null,
           "componentSlug": "mirepoix-blocks",
@@ -4780,7 +4871,7 @@
           "sourceBatchRecipeTitle": "Classic Mirepoix / Soffritto Freezer Prep"
         },
         {
-          "id": 5659,
+          "id": 5982,
           "recipeId": 353,
           "stockItemId": null,
           "componentSlug": null,
@@ -4828,7 +4919,7 @@
       ],
       "ingredients": [
         {
-          "id": 5660,
+          "id": 5983,
           "recipeId": 354,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -4847,7 +4938,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5661,
+          "id": 5984,
           "recipeId": 354,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -4866,7 +4957,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5662,
+          "id": 5985,
           "recipeId": 354,
           "stockItemId": 121,
           "componentSlug": "fresh-kale",
@@ -4885,7 +4976,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5663,
+          "id": 5986,
           "recipeId": 354,
           "stockItemId": null,
           "componentSlug": "blanched-kale-spinach",
@@ -4904,7 +4995,7 @@
           "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
         },
         {
-          "id": 5664,
+          "id": 5987,
           "recipeId": 354,
           "stockItemId": null,
           "componentSlug": null,
@@ -4952,7 +5043,7 @@
       ],
       "ingredients": [
         {
-          "id": 5665,
+          "id": 5988,
           "recipeId": 355,
           "stockItemId": 121,
           "componentSlug": "fresh-kale",
@@ -4971,7 +5062,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5666,
+          "id": 5989,
           "recipeId": 355,
           "stockItemId": 104,
           "componentSlug": "basmati-rice",
@@ -4990,7 +5081,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5667,
+          "id": 5990,
           "recipeId": 355,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -5009,7 +5100,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5668,
+          "id": 5991,
           "recipeId": 355,
           "stockItemId": null,
           "componentSlug": null,
@@ -5057,7 +5148,7 @@
       ],
       "ingredients": [
         {
-          "id": 5669,
+          "id": 5992,
           "recipeId": 356,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -5076,7 +5167,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5670,
+          "id": 5993,
           "recipeId": 356,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -5095,7 +5186,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5671,
+          "id": 5994,
           "recipeId": 356,
           "stockItemId": 121,
           "componentSlug": "fresh-kale",
@@ -5114,7 +5205,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5672,
+          "id": 5995,
           "recipeId": 356,
           "stockItemId": null,
           "componentSlug": "blanched-kale-spinach",
@@ -5133,7 +5224,7 @@
           "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
         },
         {
-          "id": 5673,
+          "id": 5996,
           "recipeId": 356,
           "stockItemId": null,
           "componentSlug": null,
@@ -5181,7 +5272,7 @@
       ],
       "ingredients": [
         {
-          "id": 5699,
+          "id": 6022,
           "recipeId": 364,
           "stockItemId": 110,
           "componentSlug": "chicken-chorizo",
@@ -5200,7 +5291,7 @@
           "sourceBatchRecipeTitle": "Smoky Chicken & Chorizo Stew Batch"
         },
         {
-          "id": 5700,
+          "id": 6023,
           "recipeId": 364,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -5219,7 +5310,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5701,
+          "id": 6024,
           "recipeId": 364,
           "stockItemId": 121,
           "componentSlug": "fresh-kale",
@@ -5238,7 +5329,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5702,
+          "id": 6025,
           "recipeId": 364,
           "stockItemId": null,
           "componentSlug": "blanched-kale-spinach",
@@ -5257,7 +5348,7 @@
           "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
         },
         {
-          "id": 5703,
+          "id": 6026,
           "recipeId": 364,
           "stockItemId": null,
           "componentSlug": null,
@@ -5304,7 +5395,7 @@
       ],
       "ingredients": [
         {
-          "id": 5704,
+          "id": 6027,
           "recipeId": 365,
           "stockItemId": 119,
           "componentSlug": "chicken-nuggs",
@@ -5323,7 +5414,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5705,
+          "id": 6028,
           "recipeId": 365,
           "stockItemId": 118,
           "componentSlug": "frozen-peas",
@@ -5335,14 +5426,14 @@
           "isFreshAddon": false,
           "isBatchComponent": true,
           "stockItemName": "Frozen peas",
-          "stockAvailableQty": 6,
+          "stockAvailableQty": 0,
           "stockDefrostingQty": 0,
-          "stockSatisfied": true,
+          "stockSatisfied": false,
           "sourceBatchRecipeId": null,
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5706,
+          "id": 6029,
           "recipeId": 365,
           "stockItemId": null,
           "componentSlug": "mashed-potatoes",
@@ -5361,7 +5452,7 @@
           "sourceBatchRecipeTitle": "Buttery Garlic Mashed Potato Cubes"
         },
         {
-          "id": 5707,
+          "id": 6030,
           "recipeId": 365,
           "stockItemId": null,
           "componentSlug": null,
@@ -5380,8 +5471,8 @@
       ],
       "yields": [],
       "stockedRequiredCount": 2,
-      "stockedSatisfiedCount": 2,
-      "canMakeNow": true,
+      "stockedSatisfiedCount": 1,
+      "canMakeNow": false,
       "hasDefrostingItem": false
     },
     {
@@ -5409,7 +5500,7 @@
       ],
       "ingredients": [
         {
-          "id": 5708,
+          "id": 6031,
           "recipeId": 366,
           "stockItemId": 118,
           "componentSlug": "frozen-peas",
@@ -5421,14 +5512,14 @@
           "isFreshAddon": false,
           "isBatchComponent": true,
           "stockItemName": "Frozen peas",
-          "stockAvailableQty": 6,
+          "stockAvailableQty": 0,
           "stockDefrostingQty": 0,
-          "stockSatisfied": true,
+          "stockSatisfied": false,
           "sourceBatchRecipeId": null,
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5709,
+          "id": 6032,
           "recipeId": 366,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -5447,7 +5538,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5710,
+          "id": 6033,
           "recipeId": 366,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -5466,7 +5557,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5711,
+          "id": 6034,
           "recipeId": 366,
           "stockItemId": null,
           "componentSlug": null,
@@ -5485,8 +5576,8 @@
       ],
       "yields": [],
       "stockedRequiredCount": 3,
-      "stockedSatisfiedCount": 3,
-      "canMakeNow": true,
+      "stockedSatisfiedCount": 2,
+      "canMakeNow": false,
       "hasDefrostingItem": false
     },
     {
@@ -5513,7 +5604,7 @@
       ],
       "ingredients": [
         {
-          "id": 5719,
+          "id": 6042,
           "recipeId": 370,
           "stockItemId": null,
           "componentSlug": "sausage-aubergine-sauce",
@@ -5532,7 +5623,7 @@
           "sourceBatchRecipeTitle": "Sausage, Roasted Aubergine & Tomato Sauce Batch"
         },
         {
-          "id": 5720,
+          "id": 6043,
           "recipeId": 370,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -5551,7 +5642,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5721,
+          "id": 6044,
           "recipeId": 370,
           "stockItemId": null,
           "componentSlug": null,
@@ -5599,7 +5690,7 @@
       ],
       "ingredients": [
         {
-          "id": 5722,
+          "id": 6045,
           "recipeId": 371,
           "stockItemId": null,
           "componentSlug": "freezer-breakfast-burritos",
@@ -5618,7 +5709,7 @@
           "sourceBatchRecipeTitle": "Loaded Freezer Breakfast Burritos Batch"
         },
         {
-          "id": 5723,
+          "id": 6046,
           "recipeId": 371,
           "stockItemId": null,
           "componentSlug": null,
@@ -5666,30 +5757,30 @@
       ],
       "ingredients": [
         {
-          "id": 5724,
+          "id": 6047,
           "recipeId": 372,
-          "stockItemId": null,
+          "stockItemId": 129,
           "componentSlug": "crumbed-chicken",
           "altGroup": null,
-          "name": "Crumbed chicken schnitzel",
+          "name": "Breaded chicken",
           "amountQty": 1,
-          "amountUnit": "schnitzel",
+          "amountUnit": "portion",
           "isOptional": false,
           "isFreshAddon": false,
           "isBatchComponent": true,
-          "stockItemName": null,
-          "stockAvailableQty": 0,
+          "stockItemName": "Breaded chicken",
+          "stockAvailableQty": 1,
           "stockDefrostingQty": 0,
-          "stockSatisfied": false,
+          "stockSatisfied": true,
           "sourceBatchRecipeId": 383,
           "sourceBatchRecipeTitle": "Crispy Panko Crumbed Chicken Schnitzel Packs"
         },
         {
-          "id": 5725,
+          "id": 6048,
           "recipeId": 372,
           "stockItemId": null,
           "componentSlug": "mashed-potatoes",
-          "altGroup": null,
+          "altGroup": "mash",
           "name": "Mashed potatoes",
           "amountQty": 1,
           "amountUnit": "1-cup block",
@@ -5704,26 +5795,45 @@
           "sourceBatchRecipeTitle": "Buttery Garlic Mashed Potato Cubes"
         },
         {
-          "id": 5726,
+          "id": 6049,
           "recipeId": 372,
-          "stockItemId": null,
+          "stockItemId": 127,
+          "componentSlug": "mash-and-peas",
+          "altGroup": "mash",
+          "name": "Mash & peas",
+          "amountQty": 1,
+          "amountUnit": "1-cup block",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Mash & peas",
+          "stockAvailableQty": 2,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 392,
+          "sourceBatchRecipeTitle": "Buttery Mash & Sweet Peas Souper Cubes"
+        },
+        {
+          "id": 6050,
+          "recipeId": 372,
+          "stockItemId": 128,
           "componentSlug": "rich-gravy-cubes",
           "altGroup": null,
-          "name": "Rich gravy cubes",
+          "name": "Beef gravy",
           "amountQty": 1,
           "amountUnit": "1/2-cup block",
           "isOptional": false,
           "isFreshAddon": false,
           "isBatchComponent": true,
-          "stockItemName": null,
-          "stockAvailableQty": 0,
+          "stockItemName": "Beef gravy",
+          "stockAvailableQty": 2,
           "stockDefrostingQty": 0,
-          "stockSatisfied": false,
+          "stockSatisfied": true,
           "sourceBatchRecipeId": 384,
-          "sourceBatchRecipeTitle": "Savory Chicken & Onion Gravy Cubes"
+          "sourceBatchRecipeTitle": "Savory Beef & Onion Gravy Cubes"
         },
         {
-          "id": 5727,
+          "id": 6051,
           "recipeId": 372,
           "stockItemId": null,
           "componentSlug": "buttered-corn-blocks",
@@ -5744,7 +5854,7 @@
       ],
       "yields": [],
       "stockedRequiredCount": 4,
-      "stockedSatisfiedCount": 0,
+      "stockedSatisfiedCount": 3,
       "canMakeNow": false,
       "hasDefrostingItem": false
     },
@@ -5772,7 +5882,7 @@
       ],
       "ingredients": [
         {
-          "id": 5728,
+          "id": 6052,
           "recipeId": 373,
           "stockItemId": null,
           "componentSlug": "chicken-cacciatore",
@@ -5791,7 +5901,7 @@
           "sourceBatchRecipeTitle": "Hunter’s Chicken Cacciatore Batch (with Mirepoix!)"
         },
         {
-          "id": 5729,
+          "id": 6053,
           "recipeId": 373,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -5810,7 +5920,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5730,
+          "id": 6054,
           "recipeId": 373,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -5829,7 +5939,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5731,
+          "id": 6055,
           "recipeId": 373,
           "stockItemId": 124,
           "componentSlug": "kalamata-olives",
@@ -5848,7 +5958,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5732,
+          "id": 6056,
           "recipeId": 373,
           "stockItemId": null,
           "componentSlug": null,
@@ -5895,7 +6005,7 @@
       ],
       "ingredients": [
         {
-          "id": 5733,
+          "id": 6057,
           "recipeId": 374,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -5914,7 +6024,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5734,
+          "id": 6058,
           "recipeId": 374,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -5933,7 +6043,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5735,
+          "id": 6059,
           "recipeId": 374,
           "stockItemId": null,
           "componentSlug": null,
@@ -5980,7 +6090,7 @@
       ],
       "ingredients": [
         {
-          "id": 5736,
+          "id": 6060,
           "recipeId": 375,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -5999,7 +6109,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5737,
+          "id": 6061,
           "recipeId": 375,
           "stockItemId": null,
           "componentSlug": "dill-ice-cubes",
@@ -6018,7 +6128,7 @@
           "sourceBatchRecipeTitle": "Fresh Dill & Olive Oil Flavor Ice Cubes"
         },
         {
-          "id": 5738,
+          "id": 6062,
           "recipeId": 375,
           "stockItemId": null,
           "componentSlug": null,
@@ -6065,7 +6175,7 @@
       ],
       "ingredients": [
         {
-          "id": 5739,
+          "id": 6063,
           "recipeId": 376,
           "stockItemId": null,
           "componentSlug": "napa-pork-rolls",
@@ -6084,7 +6194,7 @@
           "sourceBatchRecipeTitle": "Savory Napa Cabbage Pork Rolls Batch"
         },
         {
-          "id": 5740,
+          "id": 6064,
           "recipeId": 376,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -6103,7 +6213,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5741,
+          "id": 6065,
           "recipeId": 376,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -6122,7 +6232,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5742,
+          "id": 6066,
           "recipeId": 376,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -6141,7 +6251,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5743,
+          "id": 6067,
           "recipeId": 376,
           "stockItemId": null,
           "componentSlug": null,
@@ -6189,7 +6299,7 @@
       ],
       "ingredients": [
         {
-          "id": 5744,
+          "id": 6068,
           "recipeId": 377,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -6208,7 +6318,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5745,
+          "id": 6069,
           "recipeId": 377,
           "stockItemId": 115,
           "componentSlug": "garlic-spring-onion-cubes",
@@ -6227,7 +6337,7 @@
           "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
         },
         {
-          "id": 5746,
+          "id": 6070,
           "recipeId": 377,
           "stockItemId": 107,
           "componentSlug": "cooked-sushi-rice",
@@ -6246,7 +6356,7 @@
           "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
         },
         {
-          "id": 5747,
+          "id": 6071,
           "recipeId": 377,
           "stockItemId": null,
           "componentSlug": null,
@@ -6263,7 +6373,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5748,
+          "id": 6072,
           "recipeId": 377,
           "stockItemId": null,
           "componentSlug": null,
@@ -6310,7 +6420,7 @@
       ],
       "ingredients": [
         {
-          "id": 5749,
+          "id": 6073,
           "recipeId": 378,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -6329,7 +6439,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5750,
+          "id": 6074,
           "recipeId": 378,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -6348,7 +6458,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5751,
+          "id": 6075,
           "recipeId": 378,
           "stockItemId": null,
           "componentSlug": null,
@@ -6365,7 +6475,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5752,
+          "id": 6076,
           "recipeId": 378,
           "stockItemId": null,
           "componentSlug": null,
@@ -6412,11 +6522,11 @@
       ],
       "ingredients": [
         {
-          "id": 5753,
+          "id": 6077,
           "recipeId": 379,
           "stockItemId": null,
           "componentSlug": "mashed-potatoes",
-          "altGroup": null,
+          "altGroup": "mash",
           "name": "Mashed potatoes",
           "amountQty": 1,
           "amountUnit": "1-cup block",
@@ -6431,7 +6541,26 @@
           "sourceBatchRecipeTitle": "Buttery Garlic Mashed Potato Cubes"
         },
         {
-          "id": 5754,
+          "id": 6078,
+          "recipeId": 379,
+          "stockItemId": 127,
+          "componentSlug": "mash-and-peas",
+          "altGroup": "mash",
+          "name": "Mash & peas",
+          "amountQty": 1,
+          "amountUnit": "1-cup block",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Mash & peas",
+          "stockAvailableQty": 2,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 392,
+          "sourceBatchRecipeTitle": "Buttery Mash & Sweet Peas Souper Cubes"
+        },
+        {
+          "id": 6079,
           "recipeId": 379,
           "stockItemId": 117,
           "componentSlug": "frozen-sausages",
@@ -6450,7 +6579,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5755,
+          "id": 6080,
           "recipeId": 379,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -6469,26 +6598,26 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5756,
+          "id": 6081,
           "recipeId": 379,
-          "stockItemId": null,
+          "stockItemId": 128,
           "componentSlug": "rich-gravy-cubes",
           "altGroup": null,
-          "name": "Rich gravy cubes",
+          "name": "Beef gravy",
           "amountQty": 1,
           "amountUnit": "1/2-cup block",
           "isOptional": true,
           "isFreshAddon": false,
           "isBatchComponent": true,
-          "stockItemName": null,
-          "stockAvailableQty": 0,
+          "stockItemName": "Beef gravy",
+          "stockAvailableQty": 2,
           "stockDefrostingQty": 0,
-          "stockSatisfied": false,
+          "stockSatisfied": true,
           "sourceBatchRecipeId": 384,
-          "sourceBatchRecipeTitle": "Savory Chicken & Onion Gravy Cubes"
+          "sourceBatchRecipeTitle": "Savory Beef & Onion Gravy Cubes"
         },
         {
-          "id": 5757,
+          "id": 6082,
           "recipeId": 379,
           "stockItemId": null,
           "componentSlug": null,
@@ -6507,8 +6636,8 @@
       ],
       "yields": [],
       "stockedRequiredCount": 3,
-      "stockedSatisfiedCount": 2,
-      "canMakeNow": false,
+      "stockedSatisfiedCount": 3,
+      "canMakeNow": true,
       "hasDefrostingItem": false
     },
     {
@@ -6536,7 +6665,7 @@
       ],
       "ingredients": [
         {
-          "id": 5758,
+          "id": 6083,
           "recipeId": 380,
           "stockItemId": null,
           "componentSlug": "zucchini-chicken-pesto",
@@ -6555,7 +6684,7 @@
           "sourceBatchRecipeTitle": "Zucchini, Chicken & Basil Pesto Orzo Base"
         },
         {
-          "id": 5759,
+          "id": 6084,
           "recipeId": 380,
           "stockItemId": 108,
           "componentSlug": "golden-chicken-broth",
@@ -6574,7 +6703,7 @@
           "sourceBatchRecipeTitle": "Home-Made Chicken Broth Cubes"
         },
         {
-          "id": 5760,
+          "id": 6085,
           "recipeId": 380,
           "stockItemId": 122,
           "componentSlug": "parmesan-cheese",
@@ -6593,7 +6722,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5761,
+          "id": 6086,
           "recipeId": 380,
           "stockItemId": 116,
           "componentSlug": "garlic-blocks",
@@ -6612,7 +6741,7 @@
           "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
         },
         {
-          "id": 5762,
+          "id": 6087,
           "recipeId": 380,
           "stockItemId": null,
           "componentSlug": null,
@@ -6633,6 +6762,162 @@
       "stockedRequiredCount": 3,
       "stockedSatisfiedCount": 2,
       "canMakeNow": false,
+      "hasDefrostingItem": false
+    },
+    {
+      "id": 389,
+      "slug": "warm-cinnamon-rice-pudding",
+      "title": "Warm Cinnamon Rice Pudding with Berry Jam",
+      "kind": "weeknight",
+      "isFavorite": false,
+      "cuisine": "Comfort",
+      "description": "Cosy 4-minute sweet treat straight from your freezer: velvety vanilla rice pudding warmed with a splash of milk, dusted with cinnamon and topped with jam.",
+      "spriteKey": "rice-pudding",
+      "prepMinutes": 4,
+      "defrostNote": "Microwave 1/2-cup rice pudding block with 2 tbsp milk for 90 secs, stirring halfway!",
+      "servings": 1,
+      "steps": [
+        "Pop 1 half-cup block of frozen rice pudding into a bowl with a splash (2 tbsp) of milk.",
+        "Microwave 90 seconds–2 minutes, stirring halfway until creamy, glossy, and piping hot.",
+        "Dust with ground cinnamon and crown with a spoonful of berry jam, honey, or sliced fruit!"
+      ],
+      "tags": [
+        "10-min",
+        "souper-cubes",
+        "comfort",
+        "vegetarian",
+        "dessert"
+      ],
+      "ingredients": [
+        {
+          "id": 6109,
+          "recipeId": 389,
+          "stockItemId": 126,
+          "componentSlug": "rice-pudding",
+          "altGroup": null,
+          "name": "Frozen rice pudding",
+          "amountQty": 1,
+          "amountUnit": "1/2-cup block",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Frozen rice pudding",
+          "stockAvailableQty": 3,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 391,
+          "sourceBatchRecipeTitle": "Creamy Vanilla-Cinnamon Rice Pudding Cubes"
+        },
+        {
+          "id": 6110,
+          "recipeId": 389,
+          "stockItemId": null,
+          "componentSlug": null,
+          "altGroup": null,
+          "name": "Splash of milk, cinnamon & berry jam",
+          "amountQty": 2,
+          "amountUnit": "tbsp",
+          "isOptional": true,
+          "isFreshAddon": true,
+          "isBatchComponent": false,
+          "stockItemName": null,
+          "stockDefrostingQty": 0,
+          "sourceBatchRecipeId": null,
+          "sourceBatchRecipeTitle": null
+        }
+      ],
+      "yields": [],
+      "stockedRequiredCount": 1,
+      "stockedSatisfiedCount": 1,
+      "canMakeNow": true,
+      "hasDefrostingItem": false
+    },
+    {
+      "id": 390,
+      "slug": "breaded-chicken-mash-peas-gravy",
+      "title": "Breaded Chicken, Mash & Peas with Beef Gravy",
+      "kind": "weeknight",
+      "isFavorite": false,
+      "cuisine": "Comfort",
+      "description": "Ultimate zero-chop freezer feast ready tonight: crispy golden breaded chicken paired with buttery mash & sweet peas drenched in rich beef gravy!",
+      "spriteKey": "mash-and-peas",
+      "prepMinutes": 15,
+      "defrostNote": "Air-fry frozen breaded chicken 12 mins; microwave mash & peas + beef gravy cubes!",
+      "servings": 1,
+      "steps": [
+        "Air-fry or pan-fry 1 flat pack of breaded chicken at 200°C for 12–14 minutes until golden and crisp.",
+        "Microwave 1 block of mash & peas (stirring in a little knob of butter) and 1 half-cup block of beef gravy until bubbling hot.",
+        "Plate the crispy breaded chicken beside the mash & peas and pour hot beef gravy generously over everything!"
+      ],
+      "tags": [
+        "souper-cubes",
+        "flat-pack",
+        "comfort",
+        "high-protein"
+      ],
+      "ingredients": [
+        {
+          "id": 6111,
+          "recipeId": 390,
+          "stockItemId": 129,
+          "componentSlug": "crumbed-chicken",
+          "altGroup": null,
+          "name": "Breaded chicken",
+          "amountQty": 1,
+          "amountUnit": "portion",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Breaded chicken",
+          "stockAvailableQty": 1,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 383,
+          "sourceBatchRecipeTitle": "Crispy Panko Crumbed Chicken Schnitzel Packs"
+        },
+        {
+          "id": 6112,
+          "recipeId": 390,
+          "stockItemId": 127,
+          "componentSlug": "mash-and-peas",
+          "altGroup": null,
+          "name": "Mash & peas",
+          "amountQty": 1,
+          "amountUnit": "1-cup block",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Mash & peas",
+          "stockAvailableQty": 2,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 392,
+          "sourceBatchRecipeTitle": "Buttery Mash & Sweet Peas Souper Cubes"
+        },
+        {
+          "id": 6113,
+          "recipeId": 390,
+          "stockItemId": 128,
+          "componentSlug": "rich-gravy-cubes",
+          "altGroup": null,
+          "name": "Beef gravy",
+          "amountQty": 1,
+          "amountUnit": "1/2-cup block",
+          "isOptional": false,
+          "isFreshAddon": false,
+          "isBatchComponent": true,
+          "stockItemName": "Beef gravy",
+          "stockAvailableQty": 2,
+          "stockDefrostingQty": 0,
+          "stockSatisfied": true,
+          "sourceBatchRecipeId": 384,
+          "sourceBatchRecipeTitle": "Savory Beef & Onion Gravy Cubes"
+        }
+      ],
+      "yields": [],
+      "stockedRequiredCount": 3,
+      "stockedSatisfiedCount": 3,
+      "canMakeNow": true,
       "hasDefrostingItem": false
     },
     {
@@ -6660,7 +6945,7 @@
       ],
       "ingredients": [
         {
-          "id": 5566,
+          "id": 5888,
           "recipeId": 325,
           "stockItemId": null,
           "componentSlug": null,
@@ -6677,7 +6962,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5567,
+          "id": 5889,
           "recipeId": 325,
           "stockItemId": null,
           "componentSlug": null,
@@ -6694,7 +6979,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5568,
+          "id": 5890,
           "recipeId": 325,
           "stockItemId": null,
           "componentSlug": null,
@@ -6713,7 +6998,7 @@
       ],
       "yields": [
         {
-          "id": 669,
+          "id": 707,
           "recipeId": 325,
           "stockItemId": null,
           "yieldSlug": "spiced-pork-mince",
@@ -6755,7 +7040,7 @@
       ],
       "ingredients": [
         {
-          "id": 5569,
+          "id": 5891,
           "recipeId": 326,
           "stockItemId": null,
           "componentSlug": null,
@@ -6772,7 +7057,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5570,
+          "id": 5892,
           "recipeId": 326,
           "stockItemId": null,
           "componentSlug": null,
@@ -6791,7 +7076,7 @@
       ],
       "yields": [
         {
-          "id": 670,
+          "id": 708,
           "recipeId": 326,
           "stockItemId": 113,
           "yieldSlug": "velveted-beef-sirloin",
@@ -6833,7 +7118,7 @@
       ],
       "ingredients": [
         {
-          "id": 5571,
+          "id": 5893,
           "recipeId": 327,
           "stockItemId": null,
           "componentSlug": null,
@@ -6850,7 +7135,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5572,
+          "id": 5894,
           "recipeId": 327,
           "stockItemId": null,
           "componentSlug": null,
@@ -6867,7 +7152,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5573,
+          "id": 5895,
           "recipeId": 327,
           "stockItemId": null,
           "componentSlug": null,
@@ -6886,7 +7171,7 @@
       ],
       "yields": [
         {
-          "id": 671,
+          "id": 709,
           "recipeId": 327,
           "stockItemId": 115,
           "yieldSlug": "garlic-spring-onion-cubes",
@@ -6928,7 +7213,7 @@
       ],
       "ingredients": [
         {
-          "id": 5574,
+          "id": 5896,
           "recipeId": 328,
           "stockItemId": null,
           "componentSlug": null,
@@ -6945,7 +7230,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5575,
+          "id": 5897,
           "recipeId": 328,
           "stockItemId": null,
           "componentSlug": null,
@@ -6964,7 +7249,7 @@
       ],
       "yields": [
         {
-          "id": 672,
+          "id": 710,
           "recipeId": 328,
           "stockItemId": 116,
           "yieldSlug": "garlic-blocks",
@@ -7006,7 +7291,7 @@
       ],
       "ingredients": [
         {
-          "id": 5576,
+          "id": 5898,
           "recipeId": 329,
           "stockItemId": null,
           "componentSlug": null,
@@ -7023,7 +7308,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5577,
+          "id": 5899,
           "recipeId": 329,
           "stockItemId": null,
           "componentSlug": null,
@@ -7042,7 +7327,7 @@
       ],
       "yields": [
         {
-          "id": 673,
+          "id": 711,
           "recipeId": 329,
           "stockItemId": 120,
           "yieldSlug": "cooked-baked-salmon",
@@ -7083,7 +7368,7 @@
       ],
       "ingredients": [
         {
-          "id": 5578,
+          "id": 5900,
           "recipeId": 330,
           "stockItemId": null,
           "componentSlug": null,
@@ -7100,7 +7385,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5579,
+          "id": 5901,
           "recipeId": 330,
           "stockItemId": null,
           "componentSlug": null,
@@ -7117,7 +7402,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5580,
+          "id": 5902,
           "recipeId": 330,
           "stockItemId": null,
           "componentSlug": null,
@@ -7136,7 +7421,7 @@
       ],
       "yields": [
         {
-          "id": 674,
+          "id": 712,
           "recipeId": 330,
           "stockItemId": 105,
           "yieldSlug": "sushi-bake",
@@ -7178,7 +7463,7 @@
       ],
       "ingredients": [
         {
-          "id": 5581,
+          "id": 5903,
           "recipeId": 331,
           "stockItemId": null,
           "componentSlug": null,
@@ -7195,7 +7480,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5582,
+          "id": 5904,
           "recipeId": 331,
           "stockItemId": null,
           "componentSlug": null,
@@ -7214,7 +7499,7 @@
       ],
       "yields": [
         {
-          "id": 675,
+          "id": 713,
           "recipeId": 331,
           "stockItemId": 104,
           "yieldSlug": "basmati-rice",
@@ -7227,7 +7512,7 @@
           "yieldAccentColor": "#E8D9B5"
         },
         {
-          "id": 676,
+          "id": 714,
           "recipeId": 331,
           "stockItemId": 107,
           "yieldSlug": "cooked-sushi-rice",
@@ -7270,7 +7555,7 @@
       ],
       "ingredients": [
         {
-          "id": 5583,
+          "id": 5905,
           "recipeId": 332,
           "stockItemId": null,
           "componentSlug": null,
@@ -7287,7 +7572,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5584,
+          "id": 5906,
           "recipeId": 332,
           "stockItemId": null,
           "componentSlug": null,
@@ -7304,7 +7589,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5585,
+          "id": 5907,
           "recipeId": 332,
           "stockItemId": null,
           "componentSlug": null,
@@ -7323,7 +7608,7 @@
       ],
       "yields": [
         {
-          "id": 677,
+          "id": 715,
           "recipeId": 332,
           "stockItemId": null,
           "yieldSlug": "mashed-potatoes",
@@ -7365,7 +7650,7 @@
       ],
       "ingredients": [
         {
-          "id": 5586,
+          "id": 5908,
           "recipeId": 333,
           "stockItemId": null,
           "componentSlug": null,
@@ -7382,7 +7667,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5587,
+          "id": 5909,
           "recipeId": 333,
           "stockItemId": null,
           "componentSlug": null,
@@ -7399,7 +7684,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5588,
+          "id": 5910,
           "recipeId": 333,
           "stockItemId": null,
           "componentSlug": null,
@@ -7418,7 +7703,7 @@
       ],
       "yields": [
         {
-          "id": 678,
+          "id": 716,
           "recipeId": 333,
           "stockItemId": null,
           "yieldSlug": "japanese-golden-curry",
@@ -7461,7 +7746,7 @@
       ],
       "ingredients": [
         {
-          "id": 5589,
+          "id": 5911,
           "recipeId": 334,
           "stockItemId": null,
           "componentSlug": null,
@@ -7478,7 +7763,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5590,
+          "id": 5912,
           "recipeId": 334,
           "stockItemId": null,
           "componentSlug": null,
@@ -7495,7 +7780,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5591,
+          "id": 5913,
           "recipeId": 334,
           "stockItemId": null,
           "componentSlug": null,
@@ -7514,7 +7799,7 @@
       ],
       "yields": [
         {
-          "id": 679,
+          "id": 717,
           "recipeId": 334,
           "stockItemId": null,
           "yieldSlug": "slow-braised-beef-ragu",
@@ -7557,7 +7842,7 @@
       ],
       "ingredients": [
         {
-          "id": 5592,
+          "id": 5914,
           "recipeId": 335,
           "stockItemId": null,
           "componentSlug": null,
@@ -7574,7 +7859,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5593,
+          "id": 5915,
           "recipeId": 335,
           "stockItemId": null,
           "componentSlug": null,
@@ -7591,7 +7876,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5594,
+          "id": 5916,
           "recipeId": 335,
           "stockItemId": null,
           "componentSlug": null,
@@ -7610,7 +7895,7 @@
       ],
       "yields": [
         {
-          "id": 680,
+          "id": 718,
           "recipeId": 335,
           "stockItemId": null,
           "yieldSlug": "roasted-tomato-soup",
@@ -7653,7 +7938,7 @@
       ],
       "ingredients": [
         {
-          "id": 5595,
+          "id": 5917,
           "recipeId": 336,
           "stockItemId": null,
           "componentSlug": null,
@@ -7670,7 +7955,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5596,
+          "id": 5918,
           "recipeId": 336,
           "stockItemId": null,
           "componentSlug": null,
@@ -7687,7 +7972,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5597,
+          "id": 5919,
           "recipeId": 336,
           "stockItemId": null,
           "componentSlug": null,
@@ -7706,7 +7991,7 @@
       ],
       "yields": [
         {
-          "id": 681,
+          "id": 719,
           "recipeId": 336,
           "stockItemId": null,
           "yieldSlug": "gochujang-pork-packs",
@@ -7748,7 +8033,7 @@
       ],
       "ingredients": [
         {
-          "id": 5598,
+          "id": 5920,
           "recipeId": 337,
           "stockItemId": null,
           "componentSlug": null,
@@ -7765,7 +8050,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5599,
+          "id": 5921,
           "recipeId": 337,
           "stockItemId": null,
           "componentSlug": null,
@@ -7784,7 +8069,7 @@
       ],
       "yields": [
         {
-          "id": 682,
+          "id": 720,
           "recipeId": 337,
           "stockItemId": 108,
           "yieldSlug": "golden-chicken-broth",
@@ -7826,7 +8111,7 @@
       ],
       "ingredients": [
         {
-          "id": 5627,
+          "id": 5950,
           "recipeId": 345,
           "stockItemId": null,
           "componentSlug": null,
@@ -7843,7 +8128,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5628,
+          "id": 5951,
           "recipeId": 345,
           "stockItemId": null,
           "componentSlug": null,
@@ -7862,7 +8147,7 @@
       ],
       "yields": [
         {
-          "id": 683,
+          "id": 721,
           "recipeId": 345,
           "stockItemId": null,
           "yieldSlug": "syrniki-cakes",
@@ -7905,7 +8190,7 @@
       ],
       "ingredients": [
         {
-          "id": 5629,
+          "id": 5952,
           "recipeId": 346,
           "stockItemId": null,
           "componentSlug": null,
@@ -7922,7 +8207,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5630,
+          "id": 5953,
           "recipeId": 346,
           "stockItemId": null,
           "componentSlug": null,
@@ -7941,7 +8226,7 @@
       ],
       "yields": [
         {
-          "id": 684,
+          "id": 722,
           "recipeId": 346,
           "stockItemId": null,
           "yieldSlug": "chicken-meatballs",
@@ -7984,7 +8269,7 @@
       ],
       "ingredients": [
         {
-          "id": 5631,
+          "id": 5954,
           "recipeId": 347,
           "stockItemId": null,
           "componentSlug": null,
@@ -8001,7 +8286,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5632,
+          "id": 5955,
           "recipeId": 347,
           "stockItemId": null,
           "componentSlug": null,
@@ -8018,7 +8303,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5633,
+          "id": 5956,
           "recipeId": 347,
           "stockItemId": null,
           "componentSlug": null,
@@ -8037,7 +8322,7 @@
       ],
       "yields": [
         {
-          "id": 685,
+          "id": 723,
           "recipeId": 347,
           "stockItemId": null,
           "yieldSlug": "shchi-soup",
@@ -8080,7 +8365,7 @@
       ],
       "ingredients": [
         {
-          "id": 5634,
+          "id": 5957,
           "recipeId": 348,
           "stockItemId": null,
           "componentSlug": null,
@@ -8097,7 +8382,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5635,
+          "id": 5958,
           "recipeId": 348,
           "stockItemId": null,
           "componentSlug": null,
@@ -8116,7 +8401,7 @@
       ],
       "yields": [
         {
-          "id": 686,
+          "id": 724,
           "recipeId": 348,
           "stockItemId": null,
           "yieldSlug": "beef-pork-kotleti",
@@ -8158,7 +8443,7 @@
       ],
       "ingredients": [
         {
-          "id": 5636,
+          "id": 5959,
           "recipeId": 349,
           "stockItemId": null,
           "componentSlug": null,
@@ -8175,7 +8460,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5637,
+          "id": 5960,
           "recipeId": 349,
           "stockItemId": null,
           "componentSlug": null,
@@ -8194,7 +8479,7 @@
       ],
       "yields": [
         {
-          "id": 687,
+          "id": 725,
           "recipeId": 349,
           "stockItemId": null,
           "yieldSlug": "cooked-buckwheat",
@@ -8237,7 +8522,7 @@
       ],
       "ingredients": [
         {
-          "id": 5638,
+          "id": 5961,
           "recipeId": 350,
           "stockItemId": null,
           "componentSlug": null,
@@ -8254,7 +8539,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5639,
+          "id": 5962,
           "recipeId": 350,
           "stockItemId": null,
           "componentSlug": null,
@@ -8271,7 +8556,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5640,
+          "id": 5963,
           "recipeId": 350,
           "stockItemId": null,
           "componentSlug": null,
@@ -8290,7 +8575,7 @@
       ],
       "yields": [
         {
-          "id": 688,
+          "id": 726,
           "recipeId": 350,
           "stockItemId": null,
           "yieldSlug": "mirepoix-blocks",
@@ -8333,7 +8618,7 @@
       ],
       "ingredients": [
         {
-          "id": 5674,
+          "id": 5997,
           "recipeId": 357,
           "stockItemId": null,
           "componentSlug": null,
@@ -8350,7 +8635,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5675,
+          "id": 5998,
           "recipeId": 357,
           "stockItemId": null,
           "componentSlug": null,
@@ -8367,7 +8652,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5676,
+          "id": 5999,
           "recipeId": 357,
           "stockItemId": null,
           "componentSlug": null,
@@ -8386,7 +8671,7 @@
       ],
       "yields": [
         {
-          "id": 689,
+          "id": 727,
           "recipeId": 357,
           "stockItemId": 109,
           "yieldSlug": "sausage-kale-sauce",
@@ -8429,7 +8714,7 @@
       ],
       "ingredients": [
         {
-          "id": 5677,
+          "id": 6000,
           "recipeId": 358,
           "stockItemId": null,
           "componentSlug": null,
@@ -8446,7 +8731,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5678,
+          "id": 6001,
           "recipeId": 358,
           "stockItemId": null,
           "componentSlug": null,
@@ -8465,7 +8750,7 @@
       ],
       "yields": [
         {
-          "id": 690,
+          "id": 728,
           "recipeId": 358,
           "stockItemId": null,
           "yieldSlug": "blanched-kale-spinach",
@@ -8508,7 +8793,7 @@
       ],
       "ingredients": [
         {
-          "id": 5679,
+          "id": 6002,
           "recipeId": 359,
           "stockItemId": null,
           "componentSlug": null,
@@ -8525,7 +8810,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5680,
+          "id": 6003,
           "recipeId": 359,
           "stockItemId": null,
           "componentSlug": null,
@@ -8544,7 +8829,7 @@
       ],
       "yields": [
         {
-          "id": 691,
+          "id": 729,
           "recipeId": 359,
           "stockItemId": null,
           "yieldSlug": "dill-ice-cubes",
@@ -8586,7 +8871,7 @@
       ],
       "ingredients": [
         {
-          "id": 5712,
+          "id": 6035,
           "recipeId": 367,
           "stockItemId": null,
           "componentSlug": null,
@@ -8603,7 +8888,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5713,
+          "id": 6036,
           "recipeId": 367,
           "stockItemId": null,
           "componentSlug": null,
@@ -8622,7 +8907,7 @@
       ],
       "yields": [
         {
-          "id": 692,
+          "id": 730,
           "recipeId": 367,
           "stockItemId": 110,
           "yieldSlug": "chicken-chorizo",
@@ -8665,7 +8950,7 @@
       ],
       "ingredients": [
         {
-          "id": 5714,
+          "id": 6037,
           "recipeId": 368,
           "stockItemId": null,
           "componentSlug": null,
@@ -8682,7 +8967,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5715,
+          "id": 6038,
           "recipeId": 368,
           "stockItemId": null,
           "componentSlug": null,
@@ -8699,7 +8984,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5716,
+          "id": 6039,
           "recipeId": 368,
           "stockItemId": null,
           "componentSlug": null,
@@ -8718,7 +9003,7 @@
       ],
       "yields": [
         {
-          "id": 693,
+          "id": 731,
           "recipeId": 368,
           "stockItemId": 111,
           "yieldSlug": "kimchi-pork",
@@ -8761,7 +9046,7 @@
       ],
       "ingredients": [
         {
-          "id": 5717,
+          "id": 6040,
           "recipeId": 369,
           "stockItemId": null,
           "componentSlug": null,
@@ -8778,7 +9063,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5718,
+          "id": 6041,
           "recipeId": 369,
           "stockItemId": null,
           "componentSlug": null,
@@ -8797,7 +9082,7 @@
       ],
       "yields": [
         {
-          "id": 694,
+          "id": 732,
           "recipeId": 369,
           "stockItemId": 112,
           "yieldSlug": "beef-chilli",
@@ -8839,7 +9124,7 @@
       ],
       "ingredients": [
         {
-          "id": 5763,
+          "id": 6088,
           "recipeId": 381,
           "stockItemId": null,
           "componentSlug": null,
@@ -8856,7 +9141,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5764,
+          "id": 6089,
           "recipeId": 381,
           "stockItemId": null,
           "componentSlug": null,
@@ -8873,7 +9158,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5765,
+          "id": 6090,
           "recipeId": 381,
           "stockItemId": null,
           "componentSlug": null,
@@ -8892,7 +9177,7 @@
       ],
       "yields": [
         {
-          "id": 695,
+          "id": 733,
           "recipeId": 381,
           "stockItemId": null,
           "yieldSlug": "sausage-aubergine-sauce",
@@ -8935,7 +9220,7 @@
       ],
       "ingredients": [
         {
-          "id": 5766,
+          "id": 6091,
           "recipeId": 382,
           "stockItemId": null,
           "componentSlug": null,
@@ -8952,7 +9237,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5767,
+          "id": 6092,
           "recipeId": 382,
           "stockItemId": null,
           "componentSlug": null,
@@ -8969,7 +9254,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5768,
+          "id": 6093,
           "recipeId": 382,
           "stockItemId": null,
           "componentSlug": null,
@@ -8988,7 +9273,7 @@
       ],
       "yields": [
         {
-          "id": 696,
+          "id": 734,
           "recipeId": 382,
           "stockItemId": null,
           "yieldSlug": "freezer-breakfast-burritos",
@@ -9031,7 +9316,7 @@
       ],
       "ingredients": [
         {
-          "id": 5769,
+          "id": 6094,
           "recipeId": 383,
           "stockItemId": null,
           "componentSlug": null,
@@ -9048,7 +9333,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5770,
+          "id": 6095,
           "recipeId": 383,
           "stockItemId": null,
           "componentSlug": null,
@@ -9067,14 +9352,14 @@
       ],
       "yields": [
         {
-          "id": 697,
+          "id": 735,
           "recipeId": 383,
-          "stockItemId": null,
+          "stockItemId": 129,
           "yieldSlug": "crumbed-chicken",
-          "stockItemName": "Crumbed chicken schnitzel",
-          "yieldName": "Crumbed chicken schnitzel",
+          "stockItemName": "Breaded chicken",
+          "yieldName": "Breaded chicken",
           "yieldQty": 4,
-          "yieldUnit": "schnitzel",
+          "yieldUnit": "portion",
           "yieldLocation": "freezer",
           "yieldContainerType": "flat_pack",
           "yieldAccentColor": "#D49442"
@@ -9088,18 +9373,18 @@
     {
       "id": 384,
       "slug": "batch-rich-gravy-cubes",
-      "title": "Savory Chicken & Onion Gravy Cubes",
+      "title": "Savory Beef & Onion Gravy Cubes",
       "kind": "batch_cook",
       "isFavorite": false,
       "cuisine": "Comfort",
-      "description": "Deeply caramelized onion + butter-flour roux whisked with rich home-made chicken broth and a splash of soy/Worcestershire — freezes smoothly in 1/2-cup blocks!",
+      "description": "Deeply caramelized onion + butter-flour roux whisked with rich beef stock and a splash of soy/Worcestershire — freezes smoothly in 1/2-cup blocks!",
       "spriteKey": "gravy-corn-cubes",
       "prepMinutes": 25,
       "defrostNote": "Whisk vigorously when reheating to bring back that velvety diner-gravy gloss!",
       "servings": 6,
       "steps": [
         "Slowly caramelize 1 thinly sliced yellow onion in 3 tbsp butter until golden-brown and jammy.",
-        "Sprinkle in 3 tbsp flour, cook 2 minutes until nutty, then gradually whisk in 3 cups home-made chicken broth, 1 tsp soy sauce, thyme, and plenty of black pepper.",
+        "Sprinkle in 3 tbsp flour, cook 2 minutes until nutty, then gradually whisk in 3 cups rich beef broth, 1 tsp soy sauce/Worcestershire, thyme, and plenty of black pepper.",
         "Simmer 8 mins until glossy (blend smooth if you like!), cool, and freeze in six 1/2-cup Souper Cube wells."
       ],
       "tags": [
@@ -9109,7 +9394,7 @@
       ],
       "ingredients": [
         {
-          "id": 5771,
+          "id": 6096,
           "recipeId": 384,
           "stockItemId": null,
           "componentSlug": null,
@@ -9126,12 +9411,12 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5772,
+          "id": 6097,
           "recipeId": 384,
           "stockItemId": null,
           "componentSlug": null,
           "altGroup": null,
-          "name": "Chicken broth (or 3 frozen broth cubes!) & soy/Worcestershire",
+          "name": "Beef broth & soy/Worcestershire",
           "amountQty": 3,
           "amountUnit": "cups",
           "isOptional": false,
@@ -9145,17 +9430,17 @@
       ],
       "yields": [
         {
-          "id": 698,
+          "id": 736,
           "recipeId": 384,
-          "stockItemId": null,
+          "stockItemId": 128,
           "yieldSlug": "rich-gravy-cubes",
-          "stockItemName": "Rich gravy cubes",
-          "yieldName": "Rich gravy cubes",
+          "stockItemName": "Beef gravy",
+          "yieldName": "Beef gravy",
           "yieldQty": 6,
           "yieldUnit": "1/2-cup block",
           "yieldLocation": "freezer",
           "yieldContainerType": "souper_cube",
-          "yieldAccentColor": "#7D4E2D"
+          "yieldAccentColor": "#6E4226"
         }
       ],
       "stockedRequiredCount": 0,
@@ -9188,7 +9473,7 @@
       ],
       "ingredients": [
         {
-          "id": 5773,
+          "id": 6098,
           "recipeId": 385,
           "stockItemId": null,
           "componentSlug": null,
@@ -9205,7 +9490,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5774,
+          "id": 6099,
           "recipeId": 385,
           "stockItemId": null,
           "componentSlug": null,
@@ -9224,7 +9509,7 @@
       ],
       "yields": [
         {
-          "id": 699,
+          "id": 737,
           "recipeId": 385,
           "stockItemId": null,
           "yieldSlug": "buttered-corn-blocks",
@@ -9267,7 +9552,7 @@
       ],
       "ingredients": [
         {
-          "id": 5775,
+          "id": 6100,
           "recipeId": 386,
           "stockItemId": null,
           "componentSlug": null,
@@ -9284,7 +9569,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5776,
+          "id": 6101,
           "recipeId": 386,
           "stockItemId": null,
           "componentSlug": null,
@@ -9301,7 +9586,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5777,
+          "id": 6102,
           "recipeId": 386,
           "stockItemId": null,
           "componentSlug": null,
@@ -9320,7 +9605,7 @@
       ],
       "yields": [
         {
-          "id": 700,
+          "id": 738,
           "recipeId": 386,
           "stockItemId": null,
           "yieldSlug": "chicken-cacciatore",
@@ -9362,7 +9647,7 @@
       ],
       "ingredients": [
         {
-          "id": 5778,
+          "id": 6103,
           "recipeId": 387,
           "stockItemId": null,
           "componentSlug": null,
@@ -9379,7 +9664,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5779,
+          "id": 6104,
           "recipeId": 387,
           "stockItemId": null,
           "componentSlug": null,
@@ -9396,7 +9681,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5780,
+          "id": 6105,
           "recipeId": 387,
           "stockItemId": null,
           "componentSlug": null,
@@ -9415,7 +9700,7 @@
       ],
       "yields": [
         {
-          "id": 701,
+          "id": 739,
           "recipeId": 387,
           "stockItemId": null,
           "yieldSlug": "napa-pork-rolls",
@@ -9458,7 +9743,7 @@
       ],
       "ingredients": [
         {
-          "id": 5781,
+          "id": 6106,
           "recipeId": 388,
           "stockItemId": null,
           "componentSlug": null,
@@ -9475,7 +9760,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5782,
+          "id": 6107,
           "recipeId": 388,
           "stockItemId": null,
           "componentSlug": null,
@@ -9492,7 +9777,7 @@
           "sourceBatchRecipeTitle": null
         },
         {
-          "id": 5783,
+          "id": 6108,
           "recipeId": 388,
           "stockItemId": null,
           "componentSlug": null,
@@ -9511,7 +9796,7 @@
       ],
       "yields": [
         {
-          "id": 702,
+          "id": 740,
           "recipeId": 388,
           "stockItemId": null,
           "yieldSlug": "zucchini-chicken-pesto",
@@ -9522,6 +9807,181 @@
           "yieldLocation": "freezer",
           "yieldContainerType": "souper_cube",
           "yieldAccentColor": "#6FA353"
+        }
+      ],
+      "stockedRequiredCount": 0,
+      "stockedSatisfiedCount": 0,
+      "canMakeNow": false,
+      "hasDefrostingItem": false
+    },
+    {
+      "id": 391,
+      "slug": "batch-rice-pudding",
+      "title": "Creamy Vanilla-Cinnamon Rice Pudding Cubes",
+      "kind": "batch_cook",
+      "isFavorite": false,
+      "cuisine": "Comfort",
+      "description": "Simmer short-grain rice slowly in milk, cream, vanilla & cinnamon until custardy and thick — portion into 1/2-cup freezer blocks for instant cosy desserts!",
+      "spriteKey": "rice-pudding",
+      "prepMinutes": 40,
+      "defrostNote": "Keep it slightly looser than usual before freezing — reheat with a splash of milk!",
+      "servings": 6,
+      "steps": [
+        "Simmer 1 cup short-grain rice (arborio or sushi rice) with 4 cups whole milk, 1/3 cup sugar, pinch of salt, vanilla bean/extract, and a cinnamon stick on very low heat for 30 mins, stirring often.",
+        "Fold in a splash of cream (or butter) off the heat until luscious and silky.",
+        "Cool and scoop into six 1/2-cup Souper Cube wells for instant weeknight sweet treats."
+      ],
+      "tags": [
+        "weekend-batch",
+        "souper-cubes",
+        "vegetarian",
+        "dessert"
+      ],
+      "ingredients": [
+        {
+          "id": 6114,
+          "recipeId": 391,
+          "stockItemId": null,
+          "componentSlug": null,
+          "altGroup": null,
+          "name": "Short-grain rice (arborio or sushi rice)",
+          "amountQty": 1,
+          "amountUnit": "cup",
+          "isOptional": false,
+          "isFreshAddon": true,
+          "isBatchComponent": false,
+          "stockItemName": null,
+          "stockDefrostingQty": 0,
+          "sourceBatchRecipeId": null,
+          "sourceBatchRecipeTitle": null
+        },
+        {
+          "id": 6115,
+          "recipeId": 391,
+          "stockItemId": null,
+          "componentSlug": null,
+          "altGroup": null,
+          "name": "Whole milk, sugar, vanilla & cinnamon",
+          "amountQty": 4,
+          "amountUnit": "cups",
+          "isOptional": false,
+          "isFreshAddon": true,
+          "isBatchComponent": false,
+          "stockItemName": null,
+          "stockDefrostingQty": 0,
+          "sourceBatchRecipeId": null,
+          "sourceBatchRecipeTitle": null
+        }
+      ],
+      "yields": [
+        {
+          "id": 741,
+          "recipeId": 391,
+          "stockItemId": 126,
+          "yieldSlug": "rice-pudding",
+          "stockItemName": "Frozen rice pudding",
+          "yieldName": "Frozen rice pudding",
+          "yieldQty": 6,
+          "yieldUnit": "1/2-cup block",
+          "yieldLocation": "freezer",
+          "yieldContainerType": "souper_cube",
+          "yieldAccentColor": "#F3E7D3"
+        }
+      ],
+      "stockedRequiredCount": 0,
+      "stockedSatisfiedCount": 0,
+      "canMakeNow": false,
+      "hasDefrostingItem": false
+    },
+    {
+      "id": 392,
+      "slug": "batch-mash-and-peas",
+      "title": "Buttery Mash & Sweet Peas Souper Cubes",
+      "kind": "batch_cook",
+      "isFavorite": false,
+      "cuisine": "Comfort",
+      "description": "Creamy butter-and-cream-cheese mashed potatoes folded through with bright sweet green peas — an all-in-one 1-cup freezer side ready for breaded chicken & gravy!",
+      "spriteKey": "mash-and-peas",
+      "prepMinutes": 35,
+      "defrostNote": "Fold in thawed sweet peas at the very end so they stay bright green and pop!",
+      "servings": 4,
+      "steps": [
+        "Boil 1 kg peeled Yukon Gold potatoes in salted water until fork-tender, drain, and steam dry 2 mins.",
+        "Mash silky smooth with 60g butter, 80g cream cheese, warm milk, salt, and white/black pepper.",
+        "Fold in 1.5 cups blanched sweet green peas, cool slightly, and portion into four 1-cup Souper Cubes."
+      ],
+      "tags": [
+        "weekend-batch",
+        "souper-cubes",
+        "comfort",
+        "vegetarian"
+      ],
+      "ingredients": [
+        {
+          "id": 6116,
+          "recipeId": 392,
+          "stockItemId": null,
+          "componentSlug": null,
+          "altGroup": null,
+          "name": "Yukon Gold potatoes",
+          "amountQty": 1,
+          "amountUnit": "kg",
+          "isOptional": false,
+          "isFreshAddon": true,
+          "isBatchComponent": false,
+          "stockItemName": null,
+          "stockDefrostingQty": 0,
+          "sourceBatchRecipeId": null,
+          "sourceBatchRecipeTitle": null
+        },
+        {
+          "id": 6117,
+          "recipeId": 392,
+          "stockItemId": null,
+          "componentSlug": null,
+          "altGroup": null,
+          "name": "Sweet green peas (frozen or fresh)",
+          "amountQty": 250,
+          "amountUnit": "g",
+          "isOptional": false,
+          "isFreshAddon": true,
+          "isBatchComponent": false,
+          "stockItemName": null,
+          "stockDefrostingQty": 0,
+          "sourceBatchRecipeId": null,
+          "sourceBatchRecipeTitle": null
+        },
+        {
+          "id": 6118,
+          "recipeId": 392,
+          "stockItemId": null,
+          "componentSlug": null,
+          "altGroup": null,
+          "name": "Butter, cream cheese & milk",
+          "amountQty": 1,
+          "amountUnit": "set",
+          "isOptional": false,
+          "isFreshAddon": true,
+          "isBatchComponent": false,
+          "stockItemName": null,
+          "stockDefrostingQty": 0,
+          "sourceBatchRecipeId": null,
+          "sourceBatchRecipeTitle": null
+        }
+      ],
+      "yields": [
+        {
+          "id": 742,
+          "recipeId": 392,
+          "stockItemId": 127,
+          "yieldSlug": "mash-and-peas",
+          "stockItemName": "Mash & peas",
+          "yieldName": "Mash & peas",
+          "yieldQty": 4,
+          "yieldUnit": "1-cup block",
+          "yieldLocation": "freezer",
+          "yieldContainerType": "souper_cube",
+          "yieldAccentColor": "#C7D89B"
         }
       ],
       "stockedRequiredCount": 0,
@@ -9568,7 +10028,7 @@
             ],
             "ingredients": [
               {
-                "id": 5462,
+                "id": 5784,
                 "recipeId": 298,
                 "stockItemId": 102,
                 "componentSlug": "mexican-chicken-adobo",
@@ -9587,7 +10047,7 @@
                 "sourceBatchRecipeTitle": "Weekend Mexican Chicken Adobo Batch"
               },
               {
-                "id": 5463,
+                "id": 5785,
                 "recipeId": 298,
                 "stockItemId": 104,
                 "componentSlug": "basmati-rice",
@@ -9606,7 +10066,7 @@
                 "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
               },
               {
-                "id": 5464,
+                "id": 5786,
                 "recipeId": 298,
                 "stockItemId": 125,
                 "componentSlug": "mature-cheddar",
@@ -9625,7 +10085,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5465,
+                "id": 5787,
                 "recipeId": 298,
                 "stockItemId": 124,
                 "componentSlug": "kalamata-olives",
@@ -9644,7 +10104,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5466,
+                "id": 5788,
                 "recipeId": 298,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -9661,7 +10121,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5467,
+                "id": 5789,
                 "recipeId": 298,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -9717,7 +10177,7 @@
             ],
             "ingredients": [
               {
-                "id": 5476,
+                "id": 5798,
                 "recipeId": 301,
                 "stockItemId": 105,
                 "componentSlug": "sushi-bake",
@@ -9736,7 +10196,7 @@
                 "sourceBatchRecipeTitle": "Sushi Bake Souper Cube Tray"
               },
               {
-                "id": 5477,
+                "id": 5799,
                 "recipeId": 301,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -9753,7 +10213,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5478,
+                "id": 5800,
                 "recipeId": 301,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -9810,7 +10270,7 @@
             ],
             "ingredients": [
               {
-                "id": 5644,
+                "id": 5967,
                 "recipeId": 352,
                 "stockItemId": 123,
                 "componentSlug": "jar-of-capers",
@@ -9829,7 +10289,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5645,
+                "id": 5968,
                 "recipeId": 352,
                 "stockItemId": 124,
                 "componentSlug": "kalamata-olives",
@@ -9848,7 +10308,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5646,
+                "id": 5969,
                 "recipeId": 352,
                 "stockItemId": 125,
                 "componentSlug": "mature-cheddar",
@@ -9867,7 +10327,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5647,
+                "id": 5970,
                 "recipeId": 352,
                 "stockItemId": 116,
                 "componentSlug": "garlic-blocks",
@@ -9886,7 +10346,7 @@
                 "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
               },
               {
-                "id": 5648,
+                "id": 5971,
                 "recipeId": 352,
                 "stockItemId": 121,
                 "componentSlug": "fresh-kale",
@@ -9905,7 +10365,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5649,
+                "id": 5972,
                 "recipeId": 352,
                 "stockItemId": null,
                 "componentSlug": "blanched-kale-spinach",
@@ -9924,7 +10384,7 @@
                 "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
               },
               {
-                "id": 5650,
+                "id": 5973,
                 "recipeId": 352,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -9941,7 +10401,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5651,
+                "id": 5974,
                 "recipeId": 352,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -9958,7 +10418,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5652,
+                "id": 5975,
                 "recipeId": 352,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -10015,7 +10475,7 @@
             ],
             "ingredients": [
               {
-                "id": 5660,
+                "id": 5983,
                 "recipeId": 354,
                 "stockItemId": 116,
                 "componentSlug": "garlic-blocks",
@@ -10034,7 +10494,7 @@
                 "sourceBatchRecipeTitle": "Minced Garlic Flat-Frozen Snap Blocks"
               },
               {
-                "id": 5661,
+                "id": 5984,
                 "recipeId": 354,
                 "stockItemId": 122,
                 "componentSlug": "parmesan-cheese",
@@ -10053,7 +10513,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5662,
+                "id": 5985,
                 "recipeId": 354,
                 "stockItemId": 121,
                 "componentSlug": "fresh-kale",
@@ -10072,7 +10532,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5663,
+                "id": 5986,
                 "recipeId": 354,
                 "stockItemId": null,
                 "componentSlug": "blanched-kale-spinach",
@@ -10091,7 +10551,7 @@
                 "sourceBatchRecipeTitle": "Blanched Chopped Kale & Spinach Freezer Blocks"
               },
               {
-                "id": 5664,
+                "id": 5987,
                 "recipeId": 354,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -10148,7 +10608,7 @@
             ],
             "ingredients": [
               {
-                "id": 5665,
+                "id": 5988,
                 "recipeId": 355,
                 "stockItemId": 121,
                 "componentSlug": "fresh-kale",
@@ -10167,7 +10627,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5666,
+                "id": 5989,
                 "recipeId": 355,
                 "stockItemId": 104,
                 "componentSlug": "basmati-rice",
@@ -10186,7 +10646,7 @@
                 "sourceBatchRecipeTitle": "Basmati & Sushi Rice Cube Restock"
               },
               {
-                "id": 5667,
+                "id": 5990,
                 "recipeId": 355,
                 "stockItemId": 115,
                 "componentSlug": "garlic-spring-onion-cubes",
@@ -10205,7 +10665,7 @@
                 "sourceBatchRecipeTitle": "Garlic & Spring Onion Flavor Ice Cubes"
               },
               {
-                "id": 5668,
+                "id": 5991,
                 "recipeId": 355,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -10261,7 +10721,7 @@
             ],
             "ingredients": [
               {
-                "id": 5627,
+                "id": 5950,
                 "recipeId": 345,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -10278,7 +10738,7 @@
                 "sourceBatchRecipeTitle": null
               },
               {
-                "id": 5628,
+                "id": 5951,
                 "recipeId": 345,
                 "stockItemId": null,
                 "componentSlug": null,
@@ -10297,7 +10757,7 @@
             ],
             "yields": [
               {
-                "id": 683,
+                "id": 721,
                 "recipeId": 345,
                 "stockItemId": null,
                 "yieldSlug": "syrniki-cakes",
@@ -10421,15 +10881,6 @@
           ],
           "suggestedPairings": [
             {
-              "recipeId": 361,
-              "title": "Smoky Chicken & Chorizo Rice with Sweet Peas",
-              "kind": "weeknight",
-              "spriteKey": "chicken-chorizo",
-              "cuisine": "Comfort",
-              "canMakeNow": true,
-              "isFavorite": true
-            },
-            {
               "recipeId": 303,
               "title": "Creamy Garlic Salmon Pasta",
               "kind": "weeknight",
@@ -10448,12 +10899,21 @@
               "isFavorite": false
             },
             {
+              "recipeId": 361,
+              "title": "Smoky Chicken & Chorizo Rice with Sweet Peas",
+              "kind": "weeknight",
+              "spriteKey": "chicken-chorizo",
+              "cuisine": "Comfort",
+              "canMakeNow": false,
+              "isFavorite": true
+            },
+            {
               "recipeId": 366,
               "title": "10-Min Creamy Pea, Garlic & Parmesan Pasta",
               "kind": "weeknight",
               "spriteKey": "pea-parmesan-pasta",
               "cuisine": "Italian",
-              "canMakeNow": true,
+              "canMakeNow": false,
               "isFavorite": false
             }
           ]

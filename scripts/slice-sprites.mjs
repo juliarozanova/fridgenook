@@ -108,6 +108,11 @@ const SPRITE_PACKS = {
       'gravy-corn-cubes',
     ],
   },
+  '7': {
+    cols: 2,
+    rows: 1,
+    names: ['rice-pudding', 'mash-and-peas'],
+  },
 };
 
 const packConfig = SPRITE_PACKS[PACK] || SPRITE_PACKS['1'];

@@ -64,6 +64,8 @@ export const SPRITE_OPTIONS: SpriteOption[] = [
   { key: 'bubble-and-squeak', label: 'Sausage Bubble & Squeak', src: spritePath('bubble-and-squeak.png') },
   { key: 'zucchini-pesto-orzo', label: 'Zucchini Chicken Pesto Orzo', src: spritePath('zucchini-pesto-orzo.png') },
   { key: 'gravy-corn-cubes', label: 'Rich Gravy & Buttered Corn', src: spritePath('gravy-corn-cubes.png') },
+  { key: 'rice-pudding', label: 'Warm Cinnamon Rice Pudding', src: spritePath('rice-pudding.png') },
+  { key: 'mash-and-peas', label: 'Breaded Chicken, Mash & Peas', src: spritePath('mash-and-peas.png') },
 ];
 
 export function getSpriteSrc(key: string): string {
