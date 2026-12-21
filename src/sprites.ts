@@ -52,6 +52,18 @@ export const SPRITE_OPTIONS: SpriteOption[] = [
   { key: 'chicken-nuggs', label: 'Crispy Chicken Nuggs & Peas', src: spritePath('chicken-nuggs.png') },
   { key: 'pea-parmesan-pasta', label: 'Creamy Pea & Parmesan Pasta', src: spritePath('pea-parmesan-pasta.png') },
   { key: 'chorizo-kale-rigatoni', label: 'Chicken, Chorizo & Kale Rigatoni', src: spritePath('chorizo-kale-rigatoni.png') },
+  { key: 'sausage-aubergine-pasta', label: 'Sausage & Aubergine Pasta', src: spritePath('sausage-aubergine-pasta.png') },
+  { key: 'breakfast-burrito', label: 'Crispy Breakfast Burrito', src: spritePath('breakfast-burrito.png') },
+  { key: 'crumbed-chicken-feast', label: 'Crumbed Chicken, Mash & Corn', src: spritePath('crumbed-chicken-feast.png') },
+  { key: 'chicken-cacciatore-polenta', label: 'Chicken Cacciatore & Polenta', src: spritePath('chicken-cacciatore-polenta.png') },
+  { key: 'garlic-green-beans', label: 'Garlicky Blistered Green Beans', src: spritePath('garlic-green-beans.png') },
+  { key: 'roast-carrots', label: 'Honey-Garlic Roast Carrots', src: spritePath('roast-carrots.png') },
+  { key: 'napa-pork-rolls', label: 'Napa Cabbage Pork Rolls', src: spritePath('napa-pork-rolls.png') },
+  { key: 'mille-feuille-nabe', label: 'Napa Mille-Feuille Nabe', src: spritePath('mille-feuille-nabe.png') },
+  { key: 'braised-napa-shrimp', label: 'Braised Napa Cabbage & Shrimp', src: spritePath('braised-napa-shrimp.png') },
+  { key: 'bubble-and-squeak', label: 'Sausage Bubble & Squeak', src: spritePath('bubble-and-squeak.png') },
+  { key: 'zucchini-pesto-orzo', label: 'Zucchini Chicken Pesto Orzo', src: spritePath('zucchini-pesto-orzo.png') },
+  { key: 'gravy-corn-cubes', label: 'Rich Gravy & Buttered Corn', src: spritePath('gravy-corn-cubes.png') },
 ];
 
 export function getSpriteSrc(key: string): string {

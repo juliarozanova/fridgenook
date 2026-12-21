@@ -90,6 +90,24 @@ const SPRITE_PACKS = {
     rows: 1,
     names: ['chorizo-kale-rigatoni'],
   },
+  '6': {
+    cols: 4,
+    rows: 3,
+    names: [
+      'sausage-aubergine-pasta',
+      'breakfast-burrito',
+      'crumbed-chicken-feast',
+      'chicken-cacciatore-polenta',
+      'garlic-green-beans',
+      'roast-carrots',
+      'napa-pork-rolls',
+      'mille-feuille-nabe',
+      'braised-napa-shrimp',
+      'bubble-and-squeak',
+      'zucchini-pesto-orzo',
+      'gravy-corn-cubes',
+    ],
+  },
 };
 
 const packConfig = SPRITE_PACKS[PACK] || SPRITE_PACKS['1'];
