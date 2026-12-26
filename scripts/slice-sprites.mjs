@@ -90,6 +90,11 @@ const SPRITE_PACKS = {
     rows: 1,
     names: ['chorizo-kale-rigatoni'],
   },
+  'single-burrito': {
+    cols: 1,
+    rows: 1,
+    names: ['breakfast-burrito'],
+  },
   '6': {
     cols: 4,
     rows: 3,
